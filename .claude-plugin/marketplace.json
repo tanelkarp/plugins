@@ -1,0 +1,15 @@
+{
+  "name": "tanel-karp",
+  "description": "Tanel Kärp's plugins for Claude: writing, plain language and service design.",
+  "owner": {
+    "name": "Tanel Kärp"
+  },
+  "plugins": [
+    {
+      "name": "humanizer-et",
+      "source": "./plugins/humanizer-et",
+      "description": "Audit or rewrite Estonian text: AI tells, tõlkekeel, kantseliit, punctuation norms and plain language (selge keel) for the intended reader.",
+      "category": "writing"
+    }
+  ]
+}
