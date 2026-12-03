@@ -12,9 +12,10 @@ Vastan tavaliselt 7 päeva jooksul. Kui probleem leiab kinnitust, parandan selle
 
 | Pistikprogramm | Mida käivitab | Internet | Kirjutab faile |
 |---|---|---|---|
-| humanizer-et | juhised (`SKILL.md`); Pythoni skanner, mis loeb ainult talle antud faili; .docx-failide jaoks pandoc piiratud režiimis | ei | ei |
+| humanizer-et | ainult juhised (`SKILL.md`), koodi ei käivita | ei | ei |
+| valikuline skanner (`tools/humanizer-et`) | Pythoni skript, mis loeb ainult talle antud faili; .docx-failide jaoks pandoc piiratud režiimis | ei | ei |
 
-Pistikprogrammidel ei ole konksusid (*hooks*), MCP-servereid ega väliseid sõltuvusi. Kogu kood on loetav lähtekood.
+Pistikprogrammides ei ole skripte, konksusid (*hooks*), MCP-servereid ega väliseid sõltuvusi. Kogu kood on loetav lähtekood.
 
 ---
 
@@ -26,4 +27,4 @@ I usually reply within 7 days. Confirmed problems are fixed in a new version and
 
 ## What the plugins do
 
-humanizer-et runs instructions (`SKILL.md`) and a Python scanner that reads only the file it is given, plus pandoc in sandbox mode for .docx files. It makes no network connections and writes no files. The plugins have no hooks, MCP servers or external dependencies, and all code is readable source.
+humanizer-et is instructions only (`SKILL.md`) and runs no code. The optional scanner in `tools/humanizer-et` is a separate Python script that reads only the file it is given, plus pandoc in sandbox mode for .docx files; it makes no network connections and writes no files. The plugins contain no scripts, hooks, MCP servers or external dependencies, and all code is readable source.

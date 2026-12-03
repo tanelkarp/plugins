@@ -47,7 +47,9 @@ Oskuse koostas teenusedisainer Tanel Kärp, kes osales eesti selge keele standar
 
 ## Mida see käivitab?
 
-Oskus koosneb juhistest (`SKILL.md`) ja Pythoni skannerist (`scripts/et_scan.py`). Skanner loeb ainult faili, mille talle annad, ega loo internetiühendust ega kirjuta faile. .docx-failide lugemiseks kasutab see programmi pandoc, kui see on paigaldatud. Oskus ei saada sinu teksti kuhugi: teksti töötleb tehisaru teenus, mida kasutad. Täpsemalt: [privaatsuspoliitika](PRIVACY.md) ja [turvalisus](../../SECURITY.md).
+Oskus koosneb ainult juhistest (`SKILL.md`): see ei käivita koodi ega saada sinu teksti kuhugi. Teksti töötleb tehisaru teenus, mida kasutad.
+
+Pikkade tekstide jaoks on olemas valikuline skanner, mis on GitHubis eraldi kaustas [`tools/humanizer-et`](https://github.com/tanelkarp/plugins/tree/main/tools/humanizer-et) ja Releases-lehe zip-failis. Skanner loeb ainult faili, mille talle annad, ega loo internetiühendust ega kirjuta faile. Täpsemalt: [privaatsuspoliitika](PRIVACY.md) ja [turvalisus](../../SECURITY.md).
 
 ## Mida see ei tee?
 
@@ -62,7 +64,7 @@ Kui oskus jätab mustri leidmata või pakub midagi, mis eesti keelde ei sobi, av
 
 ## Litsents
 
-[CC BY 4.0](LICENSE); skanner ja testid [MIT](LICENSE-CODE). Autorsus ja allikad: [NOTICE.md](NOTICE.md).
+[CC BY 4.0](LICENSE); valikuline skanner [MIT](https://github.com/tanelkarp/plugins/blob/main/tools/humanizer-et/LICENSE). Autorsus ja allikad: [NOTICE.md](NOTICE.md).
 
 ---
 
@@ -74,6 +76,6 @@ The rules are based on public material from the Institute of the Estonian Langua
 
 **Install:** in the Claude app, find "Humanizer ET" in the Directory, or download `humanizer-et.zip` from [Releases](https://github.com/tanelkarp/plugins/releases) and upload it under **Customize → Skills**. In Claude Code: `/plugin install humanizer-et --marketplace tanelkarp/plugins`.
 
-**What it runs:** instructions (`SKILL.md`) and a Python scanner that reads only the file you give it, with no network access and no file writes; pandoc for .docx files if installed. The skill sends your text nowhere; your AI service processes it. See the [privacy policy](PRIVACY.md) and [security policy](../../SECURITY.md).
+**What it runs:** nothing. The skill is instructions only (`SKILL.md`) and sends your text nowhere; your AI service processes it. An optional Python scanner for long texts lives separately in [`tools/humanizer-et`](https://github.com/tanelkarp/plugins/tree/main/tools/humanizer-et) and in the Releases zip; it reads only the file you give it, with no network access and no file writes. See the [privacy policy](PRIVACY.md) and [security policy](../../SECURITY.md).
 
-**Licence:** [CC BY 4.0](LICENSE); scanner and tests [MIT](LICENSE-CODE).
+**Licence:** [CC BY 4.0](LICENSE); optional scanner [MIT](https://github.com/tanelkarp/plugins/blob/main/tools/humanizer-et/LICENSE).

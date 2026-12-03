@@ -3,6 +3,8 @@
 Reviewed: December 2026, before the first public release.
 Scope: the repository `plugins`, plugin `humanizer-et` 2.1.0, and the way it is published (GitHub, Claude Code marketplace, Anthropic's plugin directory).
 
+> **Update for 2.1.1.** Anthropic's directory accepts scripts only from verified organisations, so the scanner and its tests moved out of the plugin into `tools/humanizer-et/`. The plugin is now instructions only and runs no code. The scanner findings below (F1–F3) still apply to that separate tool, which is also bundled in the Releases zip.
+
 ## How to read this review
 
 ISO/IEC 27001, 27701 and 42001 are management-system standards: they are certified for an organisation, not for a file. This is a proportionate self-assessment of one small open-source plugin, using the relevant controls and principles of those standards and their guidance documents (27002, 29100, 27018) as a checklist. It is not a certification audit. Controls that only make sense for an organisation (risk treatment plans, internal audits, management review) are out of scope.

@@ -11,7 +11,7 @@ Accepts .md, .txt and .docx (.docx needs pandoc).
 Security: reads the given files only. No network access, no file writes,
 no shell. .docx files are converted by pandoc in sandbox mode with a timeout.
 
-Part of humanizer-et. Licence: MIT (see LICENSE-CODE in the repository).
+Companion tool for the humanizer-et skill. Licence: MIT (see LICENSE in this folder).
 """
 import os
 import re

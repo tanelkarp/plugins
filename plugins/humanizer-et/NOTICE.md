@@ -3,7 +3,7 @@
 humanizer-et © 2026 Tanel Kärp.
 
 - Skill instructions, examples and documentation: [CC BY 4.0](LICENSE).
-- Scanner script and tests (`skills/humanizer-et/scripts/`, `skills/humanizer-et/tests/`): [MIT](LICENSE-CODE).
+- Optional scanner and its tests (repository folder `tools/humanizer-et/`): MIT, see the LICENSE file in that folder.
 
 ## Based on
 

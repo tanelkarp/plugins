@@ -2,9 +2,9 @@ MIT License
 
 Copyright (c) 2026 Tanel Kärp
 
-This licence applies to the code in skills/humanizer-et/scripts/ and
-skills/humanizer-et/tests/. All other content in this repository is licensed
-under CC BY 4.0 (see LICENSE).
+This licence applies to the files in this folder (tools/humanizer-et/). The
+humanizer-et skill itself is licensed under CC BY 4.0
+(see plugins/humanizer-et/LICENSE).
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

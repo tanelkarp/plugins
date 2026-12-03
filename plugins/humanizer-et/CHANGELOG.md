@@ -1,5 +1,11 @@
 # Muudatused / Changelog
 
+## 2.1.1 – 2026-12
+
+Pistikprogrammis on nüüd ainult juhised. Valikuline skanner ja selle testid kolisid repositooriumi kausta `tools/humanizer-et`, sest Anthropicu kataloog lubab skripte ainult kinnitatud organisatsioonidelt. Oskus teeb kiirkontrolli ilma skannerita ja kasutab skannerit ainult siis, kui see on olemas (nt zip-failist paigaldades). Ikoon kolis kausta `.claude-plugin`.
+
+The plugin is now instructions only. The optional scanner and its tests moved to `tools/humanizer-et`, because Anthropic's directory accepts scripts only from verified organisations. The skill does its quick check without the scanner and uses it only when present (for example when installed from the zip). The icon moved to `.claude-plugin/`.
+
 ## 2.1.0 – 2026-12
 
 Ingliskeelse humanizer'i versioonis 4.0.0 ja hiljem tehtud muudatused, mis eesti oskusesse sobivad:

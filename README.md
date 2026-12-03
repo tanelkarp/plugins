@@ -46,4 +46,4 @@ Lisad tehisaru assistentidele, nagu Claude ja ChatGPT. Iga lisa õpetab assisten
 
 ## Licence
 
-Each plugin states its licence in its own folder. Humanizer ET: [CC BY 4.0](plugins/humanizer-et/LICENSE), scanner [MIT](plugins/humanizer-et/LICENSE-CODE).
+Each plugin states its licence in its own folder. Humanizer ET: [CC BY 4.0](plugins/humanizer-et/LICENSE); its optional scanner in [tools/humanizer-et](tools/humanizer-et): [MIT](tools/humanizer-et/LICENSE).

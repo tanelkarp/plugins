@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Smoke tests for et_scan.py. Run: python3 tests/test_et_scan.py"""
+"""Smoke tests for et_scan.py. Run: python3 tools/humanizer-et/tests/test_et_scan.py"""
 import re
 import subprocess
 import sys
@@ -8,7 +8,7 @@ import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-SCAN = HERE.parent / "scripts" / "et_scan.py"
+SCAN = HERE.parent / "et_scan.py"
 
 
 def run_path(path):

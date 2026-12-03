@@ -2,7 +2,7 @@
   "name": "humanizer-et",
   "displayName": "Humanizer ET",
   "description": "Audit or rewrite Estonian text: AI tells, tõlkekeel, kantseliit, punctuation norms and plain language (selge keel) for the intended reader.",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "author": {
     "name": "Tanel Kärp",
     "email": "plugins@tanelkarp.ee",
@@ -10,7 +10,7 @@
   },
   "homepage": "https://github.com/tanelkarp/plugins/tree/main/plugins/humanizer-et",
   "repository": "https://github.com/tanelkarp/plugins",
-  "license": "CC-BY-4.0 AND MIT",
+  "license": "CC-BY-4.0",
   "keywords": [
     "estonian",
     "eesti keel",
@@ -22,5 +22,5 @@
   ],
   "privacyPolicyUrl": "https://github.com/tanelkarp/plugins/blob/main/plugins/humanizer-et/PRIVACY.md",
   "supportUrl": "https://github.com/tanelkarp/plugins/issues",
-  "icon": "./assets/icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }

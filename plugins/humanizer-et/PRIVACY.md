@@ -8,13 +8,13 @@ humanizer-et ei kogu, salvesta ega saada teie andmeid. Oskuse autor ei näe teks
 
 ## Mis on humanizer-et?
 
-humanizer-et on juhiste kogum ja väike skanner, mis aitavad tehisaru tööriistal (nt Claude'il) eestikeelset teksti kontrollida ja toimetada. Oskus ise ei ole teenus: sellel ei ole serverit, kontot ega andmebaasi.
+humanizer-et on juhiste kogum, mis aitab tehisaru tööriistal (nt Claude'il) eestikeelset teksti kontrollida ja toimetada. Oskus ise ei käivita koodi. Oskus ise ei ole teenus: sellel ei ole serverit, kontot ega andmebaasi.
 
 ## Mis juhtub teie tekstiga?
 
 **Tehisaru teenus töötleb teie teksti.** Kui kasutate oskust Claude'is või mõnes muus tehisaru tööriistas, saadate teksti sellele teenusele. Teksti töötleb teenuse pakkuja (nt Anthropic) oma tingimuste ja privaatsuspoliitika järgi. humanizer-et ei saada teksti kuhugi mujale.
 
-**Skanner loeb ainult faili, mille ise annate.** Skanner on Pythoni skript, mis töötab seal, kus teie tehisaru tööriist koodi käivitab: Claude'i rakenduses teenuse pakkuja turvalises keskkonnas, Claude Code'is teie arvutis. Skanner
+**Valikuline skanner loeb ainult faili, mille ise annate.** Skanner ei kuulu pistikprogrammi: see on eraldi Pythoni skript GitHubi kaustas `tools/humanizer-et` ja Releases-lehe zip-failis. Kui seda kasutate, töötab see seal, kus teie tehisaru tööriist koodi käivitab: Claude'i rakenduses teenuse pakkuja turvalises keskkonnas, Claude Code'is teie arvutis. Skanner
 
 - loeb ainult faili, mille nimi talle antakse;
 - ei loo internetiühendust;
@@ -69,12 +69,12 @@ humanizer-et doesn't collect, store or send your data. Its author never sees the
 
 ## What humanizer-et is
 
-humanizer-et is a set of instructions and a small scanner that help an AI tool, such as Claude, check and edit Estonian text. It is not a service: it has no server, no accounts and no database.
+humanizer-et is a set of instructions that help an AI tool, such as Claude, check and edit Estonian text. The skill itself runs no code. It is not a service: it has no server, no accounts and no database.
 
 ## What happens to your text
 
 - **Your AI service processes it.** When you use the skill in Claude or another AI tool, you send your text to that service. The provider (for example Anthropic) processes it under its own terms and privacy policy. humanizer-et sends it nowhere else.
-- **The scanner reads only the file you give it.** It runs wherever your AI tool runs code: in the provider's sandbox in the Claude app, or on your computer in Claude Code. It reads only the named file, makes no network connections, writes no files, and reads .docx files through pandoc in sandbox mode.
+- **The optional scanner reads only the file you give it.** It isn't part of the plugin: it's a separate Python script in the repository's `tools/humanizer-et` folder and in the Releases zip. If you use it, it runs wherever your AI tool runs code: in the provider's sandbox in the Claude app, or on your computer in Claude Code. It reads only the named file, makes no network connections, writes no files, and reads .docx files through pandoc in sandbox mode.
 
 ## Other people's data in your text
 
