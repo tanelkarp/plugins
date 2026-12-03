@@ -2,9 +2,9 @@
 
 ## 2.1.1 – 2026-12
 
-Pistikprogrammis on nüüd ainult juhised. Valikuline skanner ja selle testid kolisid repositooriumi kausta `tools/humanizer-et`, sest Anthropicu kataloog lubab skripte ainult kinnitatud organisatsioonidelt. Oskus teeb kiirkontrolli ilma skannerita ja kasutab skannerit ainult siis, kui see on olemas (nt zip-failist paigaldades). Ikoon kolis kausta `.claude-plugin`.
+Pistikprogrammis on nüüd ainult juhised. Valikuline skanner ja selle testid kolisid repositooriumi kausta `tools/humanizer-et`, sest Anthropicu kataloog lubab skripte ainult kinnitatud organisatsioonidelt. Oskus teeb kiirkontrolli ilma skannerita ja kasutab skannerit ainult siis, kui see on olemas (nt zip-failist paigaldades). Ikoon kolis manifesti kõrvale.
 
-The plugin is now instructions only. The optional scanner and its tests moved to `tools/humanizer-et`, because Anthropic's directory accepts scripts only from verified organisations. The skill does its quick check without the scanner and uses it only when present (for example when installed from the zip). The icon moved to `.claude-plugin/`.
+The plugin is now instructions only. The optional scanner and its tests moved to `tools/humanizer-et`, because Anthropic's directory accepts scripts only from verified organisations. The skill does its quick check without the scanner and uses it only when present (for example when installed from the zip). The icon moved next to the manifest.
 
 ## 2.1.0 – 2026-12
 
@@ -23,7 +23,7 @@ Teadlik erinevus: ingliskeelne humanizer 4.0.0 lubab üldisele tekstile lisada t
 
 Skanner: lisatud §2 ja §18 mustrid, *andke teada* ei ole enam leid, *maastik* leitakse ainult abstraktses liitsõnas, *ja* ees olevat koma, mis sulgeb kõrvallause, märgitakse tõenäoliselt õigeks. Lisatud testid ja kiiruskontroll pika teksti jaoks.
 
-Pakend: pistikprogrammi manifest (`.claude-plugin/plugin.json`), privaatsuspoliitika (`PRIVACY.md`) ja turvajuhend (`SECURITY.md`).
+Pakend: pistikprogrammi manifest, privaatsuspoliitika (PRIVACY.md) ja turvajuhend (SECURITY.md).
 
 ---
 
