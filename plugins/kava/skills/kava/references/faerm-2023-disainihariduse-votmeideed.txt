@@ -1,0 +1,355 @@
+ALLIKAS
+Faerm, S. (2023). Introduction to Design Education: Theory, Research, and
+Practical Applications for Educators. New York; Abingdon: Routledge.
+https://doi.org/10.4324/9781003049166
+
+MIS SEE FAIL ON
+Kava jaoks kirjutatud omasõnaline kokkuvõte raamatu nendest mõtetest, mis
+aitavad loovalade õppekava hinnata ja ümber kujundada. See ei ole tõlge ega
+väljavõte: tsitaate siin ei ole ja raamatu teksti pluginas kaasas ei ole.
+Peatükiviited aitavad kasutajal raamatust õige koha üles leida. Kui kasutaja
+vajab täpset sõnastust või lehekülge, suuna ta raamatu enda juurde.
+
+RAAMATU KONTEKST JA PIIRID
+- Kirjutatud USA disainikõrghariduse vaatest (moe-, sise-, graafiline ja
+  tööstusdisain). Autor väidab, et samad jõud mõjutavad kõrgharidust mujalgi,
+  kuid USA rahastus-, akrediteerimis- ja kraadisüsteem erineb Eesti omast.
+- Raamat räägib peamiselt bakalaureuseõppest ja esimese aasta tudengitest.
+- Kunsti, muusika ja etenduskunstide kohta otseselt ei räägi. Kui Kava kannab
+  mõtteid nendele aladele üle, on see Kava enda järeldus ja nii tuleb seda ka
+  esitada.
+- Raamatus on ka kaastööd: Kressy (MIT), Stopher ja Revell (UAL), Marshall
+  (RMIT, varem Parsons), Orr ja Stopher (UAL), Boles (Harvard), Doren (RISD).
+
+
+1. MIKS ÕPPEKAVA PEAB MUUTUMA (ptk 1–4)
+
+Põhimõtted
+- Disaini ülesanne nihkub esemete kujundamiselt teenuste, süsteemide ja
+  teadmistepõhiste tulemuste poole. Disainer ei ole enam üksik autor, vaid
+  süsteemi mõistja ja vahendaja, kes kujundab koos kasutajate ja teiste
+  osapooltega.
+- Koos mõjuga kasvab vastutus: keskkond, ressursid, sotsiaalsed tagajärjed,
+  automatiseerimise mõju inimeste tööle. Õpe ei tohiks taanduda "ilusate
+  asjade" tootmisele.
+- Valdkond muutub nii kiiresti, et kõrgkool valmistab tudengeid ette töödeks,
+  mida veel ei ole. Seepärast on tehniliste oskuste kõrval kesksel kohal
+  kohanemisvõime, paindlikkus ja oskus aru saada, millal on lahendus
+  praeguseks piisavalt hea.
+- Kressy (ptk 4) rõhutab inimkeskse disaini oskust, süsteemide mõistmist ja
+  oskust selgitada disainiotsuse väärtust inseneride ja ärimeeste keeles. Kõige
+  väiksema sekkumisena soovitab ta ühiseid projekte teiste erialade
+  tudengitega, kus kummagi eriala loengud jäävad eraldi. Täielikult põimitud
+  programm on võimalik, kuid sel on oma raskused, sest eri taustaga õppijate
+  algteadmised erinevad väga palju.
+
+Mida see tähendab õppekava hindamisel
+- Kas õppekava eesmärgid ja õpiväljundid hõlmavad lisaks tehnilisele
+  meisterlikkusele ka uurimist, kontseptuaalset ja süsteemset mõtlemist, eetikat
+  ja valdkondadevahelist koostööd?
+- Kas õppekava sõltub konkreetsetest tööriistadest ja tehnoloogiatest, mis
+  vananevad, või arendab ülekantavaid võimeid?
+- Kas õppekavas on vähemalt üks koht, kus tudeng töötab koos teise eriala
+  tudengitega?
+
+
+2. DISAINIHARIDUSE SUUNAD JA TULEVIKUSTSENAARIUMID (ptk 6–9)
+
+Ajalooline taust (ptk 6)
+- Disainiõpe on kujunenud gildide ja õpipoisiõppe, akadeemilise Beaux-Arts'i
+  traditsiooni ja Bauhausi tegemise kaudu õppimise mõjul. Praegu liigub
+  disainiõpe kutseoskuste keskmest kontseptuaalse uurimise poole.
+
+Neli võimalikku tulevikku (Stopher ja Revell, ptk 7)
+Autorid ei ennusta, vaid joonistavad neli äärmust, et arutada, mis survet
+õppekava peab taluma:
+- suur ja tsentraliseeritud kool, mida juhivad mõõdikud ja edetabelid ning kus
+  tööturule orienteeritud erialad kasvavad ja kriitilised erialad kahanevad;
+- tehisintellekti ja platvormide toel tohutu mahuga, peamiselt veebipõhine kool,
+  kus õppematerjalid ja isegi õpiväljundid genereeritakse masinaga;
+- võrgustikuna toimiv kool, kus kogukond, külalised ja veebis osalemine on
+  korralduse alus ning füüsiline koht on üks võrgu osa;
+- institutsioonideta "mittekool": väikesed iseorganiseeruvad õpirühmad, mis
+  töötavad kohalike kogukondade konkreetsete probleemidega.
+Ühised pinged kõigis stsenaariumides: rahastuse surve ja ligipääsetavuse soov,
+kliima- ja sotsiaalse õigluse nõudmised, tööalase konkurentsivõime ootus ning
+disaini levik teistesse erialadesse.
+
+Tim Marshall (ptk 8)
+- Disainikoolid peavad loobuma suletud gildi loogikast, kui tahavad ühiskonnas
+  päriselt mõjuda.
+- Ka mittedisaini tudengeid (valikained, kõrvalerialad) tuleb õpetada sama
+  tõsiselt kui erialatudengeid, sest ühiskond vajab disaini mõistvaid juriste,
+  ärijuhte, linnaplaneerijaid ja filosoofe.
+- Õppekava ei tohiks olla lehter, mis mitmekesise taustaga sisseastujad
+  ühetaoliseks töötleb ja siis jälle mitmekesisesse maailma saadab.
+- Jäik semestrite ja kursuste järjestus ei ole ainus võimalik ülesehitus.
+  Paindlikumad õpiteed ning veebi- ja kontaktõppe kombinatsioonid aitavad
+  ligipääsu ja eri elukorraldusega õppijaid.
+- Laiem haridus (filosoofia, äri, tehnoloogia, poliitiline kontekst) teeb
+  disainerist tugevama.
+
+Ühendkuningriik: University of the Arts London (Orr ja Stopher, ptk 9)
+- Kõiki UAL-i disainitudengeid hinnatakse samade viie kriteeriumi järgi:
+  uurimine (enquiry), teadmised, protsess, tulemus ja edasiandmine
+  (communication). See näitab, et protsessi väärtustatakse sama palju kui
+  tulemust, ja kriteeriumid kujundavad kogu õppekava, õpetamise ja hindamise.
+- UAL-i Creative Attributes Framework kirjeldab üheksat omadust kolmes rühmas:
+  asjade käimalükkamine (proaktiivsus, ettevõtlikkus, paindlikkus), enda
+  näitamine teistele (suhtlemine, sidemete loomine, lugude jutustamine) ja
+  kogu elu hõlmav õppimine (uudishimu, usk oma võimetesse, vastupidavus).
+  Autorite sõnul vananevad sellised omadused aeglasemalt kui konkreetsete
+  oskuste loetelud.
+- Arengusuunad: õppekava dekoloniseerimine koostöös tudengitega, tehnoloogia
+  süvaõpe loovalade juures, praktikapõhine doktoriõpe, koostöö teiste
+  teadusaladega.
+
+Riikide võrdluse kokkuvõte (ptk 9)
+Argentina, Hiina, Itaalia ja Ühendkuningriigi näidetest jääb neli ühist suunda:
+- disain on teadmisi loov tegevus, mitte ainult kutseoskus;
+- disain väljendab kohalikku kultuurilist identiteeti ning koolid otsivad oma
+  piirkonna eripära, selle asemel et kopeerida ühtlustatud globaalset mudelit;
+- disain on sotsiaalne vastutus;
+- disainil on kasvav mittemateriaalne mõõde: digitaalne (tehisintellekt,
+  virtuaalsed prototüübid) ja psühholoogiline (heaolu, emotsionaalsed
+  vajadused). Samal ajal kasvab hinnang käsitööle, mida ei saa
+  automatiseerida.
+
+Mida see tähendab õppekava hindamisel
+- Kas õppekava üldpädevused on sõnastatud ülekantavate omadustena või ainult
+  tööriistade loeteluna?
+- Kas hindamiskriteeriumid väärtustavad uurimist ja protsessi, mitte ainult
+  lõpptulemust?
+- Kas õppekavas on läbi mõeldud kohalik kultuurikontekst (Eesti, Läänemere
+  regioon, eesti keel), mitte ainult rahvusvahelised trendid?
+- Kas õppekava lubab paindlikke õpiteid (valikmoodulid, kõrvaleriala,
+  veebiõpe) ja on avatud teiste erialade tudengitele?
+
+
+3. PEDAGOOGIKA JA ERIALA TUNNUSPEDAGOOGIKA (ptk 10)
+
+Põhimõtted
+- Õppekava õnnestub või kukub läbi õpetamise tõttu. Hästi kirjutatud
+  dokumendid ei õpeta kedagi; seda teevad õppejõud.
+- Neli pedagoogilist lähenemist:
+  - biheivioristlik: õppejõud juhib, kordab ja premeerib; annab kiiresti
+    tulemusi, kuid vähendab autonoomiat ja sügavat õppimist;
+  - konstruktivistlik: õppija loob teadmist kogemuse ja refleksiooni kaudu,
+    õppejõud kujundab tegevused (projekt- ja uurimuspõhine õpe);
+  - sotsiaalkonstruktivistlik: õppimine on sotsiaalne, toimub arutelus ja
+    koostöös;
+  - vabastav ehk kriitiline pedagoogika (Freire): tudengi hääl ja valikud on
+    keskmes, õppejõud õpib kõrvuti tudengiga.
+  Praktikas kasutatakse nende segu vastavalt eesmärgile ja õppijatele.
+- Shulmani tunnuspedagoogika (signature pedagogy) mõiste: iga elukutse
+  õpetamisel on omad iseloomulikud vormid, mis kujundavad tulevase praktiku
+  mõtlemist. Neil on kolm kihti:
+  - pinnakiht: igapäevased õppevormid (lähteülesanne, loeng, kriitika,
+    demonstratsioon) ehk teadmised;
+  - süvakiht: eeldus, kuidas eriala õpitakse. Disainis alustatakse kohe
+    tegemisest ning teooria ja praktika kulgevad paralleelselt, mitte teooria
+    enne praktikat;
+  - varjatud kiht: väärtused ja hoiakud, mida edastatakse lähteülesannete,
+    näidete, kriitikas tehtud märkuste ja selle kaudu, keda esile tõstetakse.
+- Kriitika (crit) on disainiõppe kõige tähtsam vahend: tudeng esitab töö
+  õppejõule ja kaaslastele, õpib analüüsima, sõnastama ja põhjendama.
+  Ateljees ei ole klassi esiosa: tudengid töötavad iseseisvalt ja õppejõud
+  liigub nende vahel. Muud tunnusvormid: lähteülesandega algav projektõpe,
+  ettevõtetega tehtud projektid, materjalide ja tegemise kaudu õppimine,
+  eriala sõnavara, disainiuuringu meetodid.
+- Oht: tunnuspedagoogika muutub rutiiniks, mis surub kõik õppimise ühte
+  vormi. Õppejõud peavad oma praktikat ise kriitiliselt vaatama.
+
+Mida see tähendab õppekava hindamisel
+- Ainekaardi õppemeetodite lahter peaks näitama, milline meetod millist
+  õpiväljundit toetab (konstruktiivne joondamine), mitte ainult loetlema
+  vorme.
+- Kas õppemeetodid on mitmekesised või domineerib üks vorm?
+- Varjatud õppekava: milliseid väärtusi õppekava praktikad tegelikult
+  edastavad ja kas need on teadlikult valitud?
+
+
+4. ÜLEMINEK KESKKOOLIST KÕRGKOOLI JA ESIMENE AASTA (ptk 11–12, 14)
+
+Põhimõtted
+- Gümnaasiumi kunsti- ja disainiõpe keskendub sageli tehnilistele oskustele ja
+  ühetaolistele tulemustele, kõrgkool aga kontseptuaalsele mõtlemisele ja
+  isiklikule lähenemisele. See vahe tekitab paljudele esmakursuslastele kriisi:
+  nad hakkavad kahtlema oma võimetes, erialavalikus ja eesmärkides.
+- Perry intellektuaalse arengu skeem kirjeldab, kuidas õppija liigub
+  mustvalgelt arusaamalt (on õiged vastused, mida õppejõud teab) arvamuste
+  paljususe kaudu arusaamani, et seisukohti tuleb põhjendada, ja lõpuks
+  teadlike isiklike valikuteni. Loovala õpe, kus ühte õiget vastust ei ole,
+  eeldab, et tudeng liigub esimesest staadiumist edasi. Esimene aasta peab
+  seda liikumist toetama.
+- Uue põlvkonna tudengitel on autori kirjelduse järgi tugev vajadus valiku ja
+  isikupärastamise järele, palju ekraaniaega, hirm ebatäiuslikkuse ees, vähem
+  silmast silma suhtlemist ning ärevus ebakindla maailma pärast. Õpetamises
+  aitavad valikuvõimalused (nt tudengid otsustavad koos, kui palju aega iga
+  projekt saab), varajased väikesed õnnestumised ja empaatia harjutamine.
+- Kõrgkoolile soovitatud meetmed: õppejõudude koolitus noorte täiskasvanute
+  arengust; tudengitele töötoad, mis normaliseerivad üleminekuraskusi;
+  tudengitega arutelu, mida edu loovõppes tähendab (petturisündroom, kahtlus
+  oma andes); vanemate kursuste tudengid esmakursuslaste mentoritena.
+  Gümnaasiumidega koostöös: erialatutvustused, kontseptuaalsed ülesanded juba
+  koolis ja gümnaasiumiõpetajate tutvumine kõrgkooli kriitikakultuuriga.
+
+Mida see tähendab õppekava hindamisel
+- Kas esimese aasta moodulid on üles ehitatud järk-järgult kasvava
+  iseseisvusega ja kas tudengitele tutvustatakse kriitika ja hindamise
+  loogikat?
+- Kas õppekavas või selle juures on nähtavad tugisüsteemid (mentorlus,
+  tuutorid) ja kas need on seotud õppetööga?
+- Kas õpiväljundid ja ülesanded jätavad ruumi valikutele, et sama
+  õpiväljundini saaks jõuda eri teid pidi?
+
+
+5. ÕPPEJÕU ARENG JA REFLEKSIOON (ptk 13, 14, 22, kokkuvõte)
+
+Põhimõtted
+- Loovalade õppejõud valitakse tavaliselt erialase kogemuse, mitte
+  õpetamisoskuse järgi. Autori sõnul jäetakse nad liiga sageli üksi
+  "küll sa hakkama saad" põhimõttel ning hinda maksavad tudengid.
+- Pedagoogiline ökosüsteem: institutsiooni tugi mõjutab õppejõudude
+  koolitust, see mõjutab õpetamise kvaliteeti ja see omakorda tudengite
+  õppimist. Uuringute järgi mõjutavad mitu järjestikust nõrka õpetajat
+  õppijate tulemusi pikaajaliselt ning paranev õpetamine aitab kõigepealt
+  nõrgemaid õppijaid.
+- Kriitiliselt reflekteeriv õpetamine (Dewey, Schön, Brookfield): õppejõud
+  küsib pidevalt, mida ta teeb, miks ja kuidas see õppimist mõjutab; vaatab
+  oma eeldusi ja võimusuhteid eri vaatenurkadest (enda, tudengite, kolleegide
+  ja teooria pilguga).
+- Boles (ptk 13): tõhus õpetamine põhineb kolmel koostisosal – sisu
+  valdamine, pedagoogika ja suhted. Õppejõud on tõhus siis, kui õppija oskab
+  pärast midagi uut või teisiti.
+- Rahvusvaheline võrdlus (Singapur, Lõuna-Korea, Soome): tugev õpetajate
+  valik ja ettevalmistus ning pidev erialane areng.
+- Õppejõudude mentorlus (ptk 22) aitab nii alustajaid kui ka kogenud
+  õppejõude; võimalikud mudelid on traditsiooniline, kollegiaalne ja
+  rühmamentorlus.
+
+Mida see tähendab õppekava hindamisel
+- Õppekava muudatus ilma õppejõudude toeta jääb paberile. Kui Kava soovitab
+  sisulisi muudatusi (uus hindamisviis, projektõpe, interdistsiplinaarsus),
+  tasub juurde soovitada ka õppejõudude arendus ja aine järel tehtav
+  refleksioon.
+
+
+6. AINEKAART KUI KAVANDATUD ÕPPIMISKOGEMUS (ptk 20)
+
+Põhimõtted
+- Hea ainekaart (syllabus) ei ole ülesannete ja reeglite loend, vaid näitab
+  kursust tervikliku teekonnana ja lubab, mida tudeng pärast kursust oskab.
+- Ainekaardil on kolm ülesannet: anda struktuur (mida, millal ja kuidas
+  õpitakse), olla tõendusdokument (vaidlused, akrediteerimine) ja
+  motiveerida.
+- Hea ainekaart sisaldab peale põhiandmete ka aine konteksti ja põhjendust
+  (miks just see järjestus, kuidas see seostub eriala ja teiste ainetega),
+  õpiväljundeid, õppemeetodeid koos nende eesmärgiga, iga ülesande põhjendust,
+  ajakava, mis jaotab töökoormuse ühtlaselt, materjale, hindamisviise koos
+  kriteeriumide või hindamismaatriksiga, reegleid koos põhjendustega,
+  nõuandeid edukaks õppimiseks, kaasavuse ja ligipääsetavuse põhimõtteid ning
+  viiteid tugiteenustele.
+- Tagurpidi kavandamine (backward design) kolmes etapis:
+  1. Sõnasta õpiväljundid: mida tudeng peab teadma, oskama ja väärtustama.
+     Autor peab mõistlikuks kolme kuni kuut õpiväljundit kursuse kohta.
+     Õpiväljund peab olema konkreetne, hinnatav ja kõigile tudengitele
+     kursuse aja jooksul saavutatav. Sõnastamisel aitavad Bloomi ja Finki
+     taksonoomia.
+  2. Määra hindamine: millised tõendid näitavad, et õpiväljund on saavutatud,
+     ja kuidas hindamisviis õpiväljundiga kokku sobib.
+  3. Kavanda õppetegevused ja vali, mis on hädavajalik, mis soovituslik ja mis
+     lisamaterjal. Ära koorma kursust üle.
+- Õppijakeskne sõnastus: ülesanne seotakse konkreetsete õpiväljunditega,
+  eriala praktikaga ning eelmise ja järgmise ülesandega ning kirjutatakse
+  tudengile, mitte tudengist. Soe ja toetav toon ning selgesõnaline abi
+  pakkumine suurendavad tõenäosust, et tudeng abi küsib. Karistav toon võib
+  muutuda isetäituvaks ennustuseks.
+- Uuringute põhjal hindavad tudengid põhjalikumat ainekaarti kõrgemalt kui
+  napisõnalist.
+- Ainekaart on struktuuriga, kuid paindlik ja elav dokument. Pärast kursust
+  tasub küsida, kas raskused tulid ainekaardi sisust või õpetamisest, ja
+  ainekaarti selle põhjal täiendada.
+
+Mida see tähendab õppekava hindamisel
+- Kas iga ülesande juures on näha, millist õpiväljundit see toetab?
+- Kas õpiväljundeid on kursuse mahu kohta mõistlik hulk? (NB: kohalikud
+  reeglid, nt õpiväljundite arvu seos EAP-dega, on teises failis.)
+- Kas ainekaart põhjendab aine kohta õppekavas ja ülesannete järjestust?
+- Kas ainekaardi toon on toetav ja kas hindamiskriteeriumid on tudengile
+  ette teada?
+
+
+7. HINDAMINE KUI ÕPPIMINE (ptk 21, Mariah Doren)
+
+Põhimõtted
+- Loovalal on hea tulemus olemuslikult ette teadmata, traditsiooniline
+  hindamine eeldab aga ette määratud kriteeriume. See vastuolu tekitab
+  õppejõududes ja tudengites usaldamatust hindamise vastu.
+- Kolm hindamise liiki, mida hea õpikeskkond tasakaalustab:
+  - kujundav: tagasiside töö käigus, mida tudeng saab veel kasutada;
+  - kokkuvõttev: hinnang valminud tööle, sageli hinne;
+  - arenguline: tudengi isiklik areng võrreldes tema varasema tasemega, mitme
+    projekti ulatuses.
+- Kus see tavaliselt katki läheb: lõpukriitika annab tagasisidet, mida pole
+  enam võimalik rakendada; ateljeevestlused (desk crit) ei ole seotud
+  õpiväljunditega; arenguline hindamine toimub juhuslikult ega kajastu hindes.
+  Viimase tõttu puudub koht, kus arutada tudengiga pikemaajalisi teemasid,
+  sealhulgas identiteeti ja diskrimineerimist.
+- Reflekteeriv praktika (Schön, Vygotsky, Brookfield): tudeng arendab oskust
+  hinnata, kas tema mõte jõuab teisteni nii, nagu ta tahtis, ja teadmine
+  tekib dialoogis.
+- Hindamismaatriks (rubric) Bloomi taksonoomia astmete järgi aitab nihutada
+  hindamise fookuse valminud esemelt protsessile ja arengule: mõistmine,
+  teostamine, analüüs ja lõpuks uute lahenduste pakkumine. Eraldi
+  kriteeriumid näitavad, miks sama hinde saanud tööd on täiesti erinevad
+  (tugev idee ja nõrk teostus, vastupidine olukord või suur isiklik hüpe).
+  Tudengid võivad kriteeriumide koostamises osaleda. Kõrgemate tasandite
+  kriteeriumid peavad olema kontekstitundlikud, mitte jäigad. Riskijulgust
+  võib hinnata omaette kriteeriumina.
+- Soovitatud ülesehitus:
+  1. lähteülesanne sõnastab selgelt ootused ja hindamiskriteeriumid;
+  2. töö käigus antakse kujundavat tagasisidet kokkulepitud hetkedel ja
+     peetakse ühiseid arutelusid;
+  3. lõpus on kaks eraldi osa: tudengi ja õppejõu vaheline maatriksipõhine
+     kokkuvõttev hinnang ning avalik kriitika kui avatud arutelu, kus
+     tähendus sünnib ühiselt.
+  Nii liigutakse õppimise hindamiselt hindamisele kui õppimisele.
+- Loovõppe lõppeesmärk on lõpetaja, kes oskab ise oma töö kvaliteeti näha,
+  teab, millal parandada, ja oskab selle väärtust teistele sõnastada.
+
+Mida see tähendab õppekava hindamisel
+- Kas ainekaardi hindamisosas on näha kõik kolm hindamise liiki?
+- Kas hindamiskriteeriumid on seotud õpiväljunditega ja tudengile ette
+  teada?
+- Kas avalik kriitika on lahutatud hindest või kannab see kogu kokkuvõtva
+  hindamise raskust?
+- Kas tudeng saab tagasisidet ajal, mil ta saab seda veel kasutada?
+
+
+8. MOTIVATSIOON, KAASAVUS JA KLASSIRUUM (ptk 15–19)
+
+- Motivatsioon sõltub sellest, kas tudeng peab sisu väärtuslikuks, usub oma
+  võimesse hakkama saada ja tajub keskkonda toetavana (Ambrose jt). Aitavad
+  varajased väikesed õnnestumised, valikuvõimalused, seos tudengi enda
+  eesmärkidega, regulaarne ja suunatud tagasiside ning kasvule suunatud
+  mõtteviisi toetamine.
+- Kaasav õpikeskkond: turvatunne ja kuuluvus on õppimise eeldus. Aitavad
+  mitmekesised õpetamisviisid, selge kaasavuse põhimõte ainekaardis ja
+  õppejõu valmisolek rääkida ebavõrdsusest.
+- Usaldus ja konfliktide lahendamine: küsimused toimivad sageli paremini kui
+  väited; õppejõud hoiab rahu ja eraldab inimese probleemist.
+
+Mida see tähendab õppekava hindamisel
+- Kas ainekaardis on kaasavuse ja ligipääsetavuse põhimõtted ning viited
+  tugiteenustele?
+- Kas õppekava pakub valikuid, mis lasevad tudengil siduda õppe oma
+  eesmärkidega?
+
+
+KUIDAS KAVA SEDA FAILI KASUTAB
+- Taustateadmisena soovituste põhjendamiseks, mitte tsitaatide allikana.
+- Viitamisel kirjuta näiteks "Faerm (2023, ptk 21) järgi" ja anna mõte edasi
+  oma sõnadega.
+- Too vajadusel välja USA konteksti piirid ning hoia raamatu soovitused lahus
+  kõrgharidusstandardi nõuetest ja kõrgkooli enda reeglitest.

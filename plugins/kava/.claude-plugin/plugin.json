@@ -1,0 +1,27 @@
+{
+  "name": "kava",
+  "displayName": "Kava",
+  "description": "Part of an educational design toolbox for higher education. Evaluate and redesign curricula, modules and course descriptions in creative higher education (art, design, architecture, music, theatre, film) against the Estonian higher education standard and good practice. Works in Estonian.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tanel Kärp",
+    "email": "plugins@tanelkarp.ee",
+    "url": "https://tanelkarp.ee"
+  },
+  "homepage": "https://github.com/tanelkarp/plugins/tree/main/plugins/kava",
+  "repository": "https://github.com/tanelkarp/plugins",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "curriculum",
+    "õppekava",
+    "higher education",
+    "kõrgharidus",
+    "learning outcomes",
+    "õpiväljundid",
+    "art and design education",
+    "estonian"
+  ],
+  "privacyPolicyUrl": "https://github.com/tanelkarp/plugins/blob/main/plugins/kava/PRIVACY.md",
+  "supportUrl": "https://github.com/tanelkarp/plugins/issues",
+  "icon": "./.claude-plugin/icon.png"
+}

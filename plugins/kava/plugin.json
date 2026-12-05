@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kava",
+  "version": "1.0.0",
+  "description": "Loovalade kõrgkoolide õppekavade hindamise ja arendamise abiline: kõrgharidusstandard, õpiväljundid, ainekaardid ja hindamine.",
+  "author": {
+    "name": "Tanel Kärp",
+    "email": "plugins@tanelkarp.ee",
+    "url": "https://tanelkarp.ee"
+  },
+  "homepage": "https://github.com/tanelkarp/plugins/tree/main/plugins/kava",
+  "repository": "https://github.com/tanelkarp/plugins",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "curriculum",
+    "õppekava",
+    "higher education",
+    "learning outcomes",
+    "art and design education",
+    "estonian"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Education & Research",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png",
+        "displayName": "Kava",
+        "developerName": "Tanel Kärp",
+        "shortDescription": "Loovalade õppekavade hindamise ja arendamise abiline",
+        "longDescription": "Kava on osa haridusdisaini tööriistakastist, mis on mõeldud kõrgkoolide õppekavameeskondadele. See on õppekava tasandi disainitööriist: aitab loovalade kõrgkoolide õppekavajuhtidel ning kvaliteedi- ja õppespetsialistidel hinnata õppekava, moodulit või ainekaarti kõrgharidusstandardi ja hea tava järgi ning kujundada see sisuliselt ümber. Vastab eesti keeles.",
+        "defaultPrompt": [
+          "Palun hinda mu õppekava terviklikkust",
+          "Palun hinda mu õppekava vastavust kõrgharidusstandardile",
+          "Palun aita mul koostada ainekaart"
+        ]
+      }
+    }
+  }
+}

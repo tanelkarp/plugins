@@ -1,0 +1,207 @@
+ALLIKAS
+Pilli, E. (koost. ja toim.) (2009). Väljundipõhine hindamine kõrgkoolis.
+Tartu: Sihtasutus Archimedes, programm Primus.
+Kättesaadav Eesti Rahvusraamatukogu digiarhiivis DIGAR:
+https://digar.ee/arhiiv/en/download/113311
+
+MIS SEE FAIL ON
+Kava jaoks kirjutatud omasõnaline kokkuvõte käsiraamatu põhimõtetest, mis
+aitavad hinnata ainekaartide õpiväljundeid, hindamismeetodeid ja
+hindamiskriteeriume. Raamatu enda teksti pluginas kaasas ei ole, sest selle
+taaskasutusõigus ei ole avalikult antud. Täisteksti saab lugeda DIGAR-ist.
+
+KONTEKST JA PIIRID
+- Raamat ilmus 2009. aastal, väljundipõhisele õppele ülemineku ajal. Selle
+  õigusviited (eriti tollane "ühtse hindamissüsteemi" määrus) ei pruugi enam
+  kehtida. Kehtivad nõuded tuleb kontrollida Riigi Teatajast.
+- Raamat on kirjutatud kõigile erialadele. Näidete seas on ka kaks
+  loovala ainet: joonistamine ja tootedisain (pakendidisaini projekt).
+- Raamat käsitleb hindamist peamiselt kriteeriumipõhisena: hinnatakse
+  õpiväljundite saavutamist, mitte tudengi arengut ega võrdlust kaaslastega.
+  Loovalade kirjanduses (Orr ja Shreeve 2018; Faerm 2023) väärtustatakse
+  lisaks protsessi ja isiklikku arengut. See pinge tuleb Kaval vajadusel
+  kasutajale välja tuua.
+
+
+1. PÕHIMÕISTED JA -PÕHIMÕTTED (ptk 1.1)
+
+- "Hindamine" on raamatus laiem kui hinde panemine: see hõlmab ka
+  tagasisidet ja soovitusi ning teabe andmist teistele osapooltele.
+- Väljundipõhise hindamise kolm alust:
+  1. hinnatakse, kas ja mil määral on aine, mooduli või õppekava
+     õpiväljundid saavutatud;
+  2. hindamismeetod valitakse õpiväljundi järgi ja õpiväljundi tegusõna
+     vihjab sobivale meetodile;
+  3. objektiivsuse tagavad hindamiskriteeriumid, mis on õpiväljundist
+     detailsemad ja peamiselt kvalitatiivsed.
+- Hindamise kaks funktsiooni:
+  - kokkuvõttev (assessment of learning): tagasivaatav otsus, kas
+    õpiväljundid on saavutatud, kas eristavalt (hinne) või mitteeristavalt
+    (arvestatud või mittearvestatud);
+  - kujundav (assessment for learning): tagasiside õppimise ajal, mida
+    tudeng saab enne kokkuvõtvat hindamist kasutada.
+  Rõhk liigub kokkuvõtvalt kujundavale. Kujundav hindamine on eriti tähtis
+  keskmistele ja nõrgematele tudengitele, kes kipuvad oma ebaõnnestumist
+  seletama võimete puudumisega.
+- Sobib ainult kriteeriumipõhine hindamine. Normipõhine ehk kaaslastega
+  võrdlev hindamine ei sobi, sest siis ei saa kriteeriume ette anda.
+- Kõik õpiväljundid peavad olema vähemalt lävendi tasemel saavutatud. Vana
+  loogika, mille järgi 51% aine mahust annab positiivse hinde, ei taga, et
+  kõik õpiväljundid on saavutatud.
+
+
+2. HINDAMISE KAVANDAMINE AINE TASANDIL (ptk 1.2)
+
+Raamat kirjeldab ringprotsessi: õpiväljundid → hindamismeetodid →
+hindamiskriteeriumid → tudengitele tutvustamine → hindamine → ülevaatus.
+
+Õpiväljundid
+- Head õpiväljundid vastavad kõrgharidustasemele, toetavad mooduli ja
+  õppekava õpiväljundeid ning on hinnatavad.
+- Praktika ja kirjandus (Biggs ja Tang; Moon) soovitavad hoida aine
+  õpiväljundite arvu nelja ja kuue vahel. Rohkem kui kuue õpiväljundi
+  hindamine muutub keeruliseks.
+- Õpiväljundid kirjeldatakse lävendi ehk miinimumtasemel. Kui palju tudengeid
+  kukub läbi, võivad õpiväljundid olla kogemata sõnastatud "hea" või "väga
+  hea" tasemel.
+
+Hindamismeetodid
+- Meetod peab sobima õpiväljundiga nii sisu kui ka omandamise viisi poolest:
+  kui õpiväljund nõuab analüüsi, ei sobi valikvastustega test.
+- Kõik õpiväljundid peavad saama hinnatud, kuid iga õpiväljundi jaoks ei ole
+  vaja eraldi meetodit.
+- Soovitus on kasutada aines kaht-kolme suuremat meetodit, mitte üht
+  hiiglaslikku või paljusid pisikesi.
+- Sõnad "eksam" ja "arvestus" ei ütle hindamise kohta midagi. Ainekaardil
+  tuleb kirjeldada tegelik meetod.
+- Meetodi ajakulu peab olema mõistlik. Kui see ei ole võimalik, ei tohi
+  ohverdada sobivust, vaid tuleb muuta rühma suurust, õpiväljundeid või
+  kasutada enese- ja vastastikhindamist.
+- Ainekaardilt peab olema näha iga meetodi kaal lõpphindes.
+- Autentne hindamine: ülesanne on võimalikult lähedal päris olukorrale
+  (näiteks tudeng peab kõne päriselt, mitte ei kirjuta selle kava).
+
+Hindamiskriteeriumid
+- Kaks liiki: lävendikriteeriumid (millal on õpiväljund saavutatud;
+  mitteeristav hindamine) ja hindekriteeriumid (mis sooritus vastab mis
+  hindele; eristav hindamine). Hindekriteeriumide madalaim tase on ühtlasi
+  lävend.
+- Kriteeriumid koostatakse alt üles: kõigepealt lävend (kõigi õpiväljundite
+  saavutamine, hinne D), seejärel kõrgemate hinnete kirjeldused. Hinne E
+  tähendab, et olulisemad õpiväljundid on saavutatud.
+- Kriteeriumid peavad olema sisulised ja kvalitatiivsed. Eristava hindamise
+  korral sobib vormistada need tabeli või maatriksina.
+- Kriteeriumiks ei sobi:
+  - kohalolek loengutel või praktikumides (see võib olla hindamise
+    eeltingimus, kuid ei tõenda õpiväljundi saavutamist);
+  - protsendid aine mahust, mis lubavad mõne õpiväljundi saavutamata jätta;
+  - ainult vormilised nõuded (pikkus, viidete arv), mis kuuluvad pigem
+    ülesande juhendisse;
+  - õpiväljundist madalama taseme kirjeldus;
+  - õigeaegne esitamine (hilinemise tagajärjed võib kirja panna eraldi ja
+    tudengile ette teatada).
+- Rühmatöö puhul peab kriteeriumidest olema näha, kuidas hinnatakse
+  individuaalset panust: rollide jaotus, igaühe nähtav osa,
+  vastastikhindamine või mitteeristav hindamine. Kui panust ei saa eristada,
+  saavad kõik sama hinde.
+
+Tutvustamine ja ülevaatus
+- Õpiväljundid ja hindamine tutvustatakse kursuse alguses ning need peavad
+  olema õppeinfosüsteemis piisavalt üksikasjalikult kirjas.
+- Pärast kursust vaadatakse üle õpiväljundid, meetodid ja kriteeriumid ning
+  täpsustatakse neid, kui tudengid said ülesandest valesti aru või kui
+  hindamine osutus liiga töömahukaks.
+
+
+3. TERVIKHINDAMINE JA ÜLDPÄDEVUSED (ptk 1.3)
+
+- Hindamine ei tohi muutuda osade summaks. Tervikhindamisel määratakse kõige
+  olulisem komponent ja hinnatakse lõppsooritust tervikuna (näiteks kas
+  kunstiteos on loov ja kõnekas). See nõuab hindajalt tõlgendavat otsust,
+  kuid tugineb samuti kriteeriumidele.
+- Kui õpiväljundis on üldpädevus (näiteks meeskonnatöö), tuleb seda ka
+  päriselt hinnata. Muidu jääb see formaalseks.
+
+
+4. ENESE- JA VASTASTIKHINDAMINE (ptk 1.4)
+
+- Arendab ennastjuhtivat õppijat ja tulevases töös vajalikku oskust oma tööd
+  analüüsida. Sobib nii kujundavaks kui ka kokkuvõtvaks hindamiseks.
+- Vastuväited: ajakulu, tudengite stress ja tunne, et hindamine on õppejõu
+  töö.
+- Uuringute järgi kipuvad tugevad tudengid end alahindama ja nõrgemad
+  ülehindama.
+- Soovitused: tutvusta ja harjuta enne kasutamist, koosta selged juhendid,
+  arutage kriteeriumid koos läbi. Alusta lühikestest küsimustest (mis on
+  töö tugev külg, mis nõrk, mille poolest on see eelmisest parem, mida
+  järgmisel korral teha). Subjektiivsuse vähendamiseks võib vastastik-
+  hindamine olla anonüümne.
+
+
+5. VÕTA (ptk 1.5)
+
+- Varasemate õpingute ja töökogemuse arvestamine on hindamise erivorm, mis
+  vajab samuti õpiväljundipõhiseid kriteeriume. Õpimapp sobib suuremate
+  taotluste puhul. Taotlus sisaldab tavaliselt töökogemuse kirjeldust,
+  täidetud rolle, õpitu analüüsi ja tõendeid.
+
+
+6. KUJUNDAV HINDAMINE (ptk 1.6)
+
+- Kujundavat ja kokkuvõtvat hindamist eristab eesmärk, mitte vorm. Kui
+  jooksvad hinded mõjutavad lõpphinnet, on tegemist kokkuvõtva hindamisega.
+- Kujundav hindamine peab olema süsteemne ja sisuline. Õppimist toetab
+  rohkem tagasiside protsessi ajal kui hinnang lõpus.
+- Suurtes rühmades aitab kriteeriumipõhine hindamisleht või tagasiside
+  ainult kõige olulisemate kriteeriumide kohta.
+- Sage viga on liiga kriitiline tagasiside. Hea tagasiside algab ja lõpeb
+  julgustavalt ning võtab kokku kõige olulisema.
+
+
+7. HINDAMISMEETODID (ptk 2)
+
+Raamat kirjeldab 15 meetodit koos nende võimaluste, ohtude ja näidetega.
+Loovaladel on eriti kasulikud:
+- Projekt: pikemaajaline, sageli rühmatöö, kus protsessi ja selles
+  arendatud pädevuste hindamine on sama tähtis kui tulemus. On autentne, kui
+  sisaldab tegutsemist ja tulemuste analüüsi, mitte ainult teoreetilist
+  kava.
+- Õpimapp (portfoolio): töömapp (kogu protsess visanditest lõpptulemuseni),
+  näidismapp (parimad tööd), arengumapp (areng pikema aja jooksul) ja
+  teemamapp. Võib olla etteantud struktuuriga või isiklik, aine-, mooduli-
+  või õppekavapõhine. Võimaldab hinnata nii protsessi kui ka tulemust. Oht:
+  eesmärk ja õpiväljundid jäävad tudengile ja vahel ka õppejõule ebaselgeks.
+- Õpipäevik: aitab siduda loetut, kuuldut ja kogetut isiklikuks tervikuks ja
+  analüüsida varasemat kogemust. Toetavad juhtküsimused.
+- Praktilise õppimise refleksioon: seob teooria ja praktika. Mitu hindajat
+  teeb hindamise usaldusväärsemaks.
+- Esitlus, analüüs, essee, uurimistöö ja suuline vestlus sobivad
+  loovaladel eelkõige teooria- ja uurimisainetes ning lõputöö juures.
+
+
+8. LOOVALADE NÄITED RAAMATUS (ptk 3.3 ja 3.10)
+
+- Joonistamine (rakenduskõrgharidus, 3 EAP): hinnatakse juhendamisel ja
+  iseseisvalt valminud joonistuste ning visandite väljapanekut. Hindab
+  komisjon, kes arutleb tööde üle; tudengid võivad arutelu jälgida, selles
+  osaleda ja oma töid kaitsta. Hindekriteeriumid on kirjeldatud iga hinde
+  kohta (terviklikkus, isikupära, kompositsioon, proportsioonid, modelleerimine,
+  materjalikasutus, visandite tabavus).
+- Tootedisain (pakendidisaini projekt, 2 EAP): hinnatakse uurimust,
+  kavandeid, dokumentatsiooni, prototüüpi täismõõdus ning väljapanekut ja
+  esitlust. Hindekriteeriumid kirjeldavad iga hinde jaoks uurimuse
+  süsteemsust, idee isikupära ja esteetilist väärtust, konstruktsiooni ja
+  teostatavust ning esitluse veenvust.
+- Tähelepanek Kavalt: mõlemas näites on hindamise osana nimetatud ka
+  suhtumine õppetöösse, aktiivsus või tunnis osalemine. Raamatu enda
+  põhimõtete järgi ei sobi need hindamiskriteeriumiks, vaid ainult
+  hindamise eeltingimuseks. Seda vastuolu kohtab loovalade ainekaartidel
+  sageli ja Kava võib sellele tähelepanu juhtida.
+
+
+KUIDAS KAVA SEDA FAILI KASUTAB
+- Ainekaardi hindamisosa kontrollimiseks: kas iga õpiväljund on hinnatud,
+  kas meetod sobib õpiväljundiga, kas kriteeriumid on sisulised ja lävendist
+  üles ehitatud ning kas meetodite kaalud on näha.
+- Viitamisel kirjuta näiteks "Pilli (2009, ptk 1.2) järgi" ja anna mõte edasi
+  oma sõnadega. Täpsemaks lugemiseks suuna kasutaja DIGAR-i.

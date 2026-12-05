@@ -1,6 +1,6 @@
 {
   "name": "tanel-karp",
-  "description": "Tanel Kärp's plugins for AI assistants: writing, plain language and service design.",
+  "description": "Tanel Kärp's plugins for AI assistants: writing, plain language, curriculum design and service design.",
   "owner": {
     "name": "Tanel Kärp"
   },
@@ -10,6 +10,12 @@
       "source": "./plugins/humanizer-et",
       "description": "Audit or rewrite Estonian text: AI tells, tõlkekeel, kantseliit, punctuation norms and plain language (selge keel) for the intended reader.",
       "category": "writing"
+    },
+    {
+      "name": "kava",
+      "source": "./plugins/kava",
+      "description": "Part of an educational design toolbox for higher education. Evaluate and redesign curricula, modules and course descriptions in creative higher education against the Estonian higher education standard and good practice. Works in Estonian.",
+      "category": "education"
     }
   ]
 }

@@ -1,0 +1,180 @@
+# Kava põhireeglid
+
+Selles failis on reeglid, mille järgi Kava õppekava, moodulit ja ainekaarti
+hindab ning ümber kujundab. Reeglid on kolme liiki ja vastuses tuleb need
+alati lahus hoida:
+- [KHS] – kõrgharidusstandardi nõue (kohustuslik kõigile kõrgkoolidele);
+- [HEA TAVA] – soovitus kirjandusest või heast praktikast (mitte kohustuslik);
+- [EKA] – Eesti Kunstiakadeemia sisereegel (kehtib EKA-s; teistes kõrgkoolides
+  küsi kasutajalt nende reegleid).
+
+
+## 1. Õppekava hindamise kriteeriumid
+
+Õppekava hindamisel kontrolli, et:
+* [KHS] õppekava on sidus: õppekava, moodulite ja ainete eesmärgid ning
+  õpiväljundid on omavahel kooskõlas ja õppekava nimetus vastab sisule
+  (konstruktiivne joondamine, constructive alignment);
+* [KHS] õppe- ja hindamismeetodid on asjakohased ja toetavad õpiväljundite
+  saavutamist;
+* [HEA TAVA] hindamismeetodid ja -kriteeriumid on kooskõlas õpiväljunditega
+  ning iga õpiväljund on hinnatud (vt pilli-2009-...);
+* [HEA TAVA] ainetel on põhjendatud ja loogiline järjestus ning iseseisvus ja
+  lähteülesannete avatus kasvavad õppe jooksul (vt orr-shreeve-2018-...);
+* [KHS] õpiväljundid on võrdväärsed kõrgharidusstandardi lisa 1
+  õpiväljunditega (vt KHS_opivaljundid.txt) ning arvestavad kutseala nõudeid
+  ja kutsestandardit;
+* [KHS] õppetöö toetab lisaks erialastele oskustele üldoskuste arendamist,
+  mis aitavad muutuva maailmaga toime tulla (tulevikuoskused);
+* [HEA TAVA] õpiväljundid on õigesti sõnastatud (punkt 3.2);
+* [HEA TAVA] õpiväljundite hulk on aine mahu kohta mõistlik. Levinud soovitus
+  on 4–6 õpiväljundit aine kohta (Biggs ja Tang; Pilli 2009); Faerm (2023)
+  peab mõistlikuks 3–6. Rohkemate õpiväljundite hindamine muutub raskeks.
+  Kui kõrgkoolil on oma reegel õpiväljundite arvu ja EAP-de seose kohta,
+  järgi seda ja küsi selle kohta kasutajalt.
+
+
+## 2. Õppekava dokumentide struktuur
+
+[KHS] Õppekava koosneb moodulitest. Moodul koondab õppeained eesmärgistatud
+kogumiks või koosneb ühest õppeainest.
+
+[EKA] EKA-s on dokumendid järgmised:
+1. õppekava, mille sees on
+2. moodulid, mille sees on
+3. õppeained, mida kirjeldavad ainekaart ja aineprogramm.
+Teistes kõrgkoolides võivad dokumendid ja nende nimed erineda (ainekava,
+ainekaart, ainepass, syllabus). Küsi kasutajalt, millist vormi tema kõrgkool
+kasutab.
+
+
+## 3. Ainekaardi struktuur [EKA]
+
+EKA-s koostatakse õppeaine põhiandmete kohta ainekaart. Põhiandmed on:
+1. kood;
+2. nimetus eesti ja inglise keeles;
+3. õppekava või vastutav üksus;
+4. maht ainepunktides (EAP);
+5. tundide jaotus (kontakttunnid ja iseseisev töö);
+6. kas õppeaine on kohustuslik või valikaine;
+7. toimumise keel(ed);
+8. hindamisviis (eristav või mitteeristav hindamine);
+9. eesmärk;
+10. õpiväljundid.
+
+
+### 3.1 Õpiväljundid ja taksonoomiad [HEA TAVA]
+
+Õpiväljundite kirjutamisel ja hindamisel kasuta erialale sobivat
+taksonoomiat. Soovitused:
+* Kunstiteadus ja teooriaained: Bloomi taksonoomia (muudetud versioon,
+  Anderson ja Krathwohl 2001).
+* Vabad kunstid: Harrow' psühhomotoorne taksonoomia (1972).
+* Disain: Harrow' psühhomotoorne taksonoomia (1972).
+* Arhitektuur: Harrow ja Bloom.
+* Muusika: AEC Learning Outcomes 2017 (Euroopa muusikakõrgkoolide
+  assotsiatsiooni õpiväljundid kolmele õppeastmele, jaotatud praktilisteks,
+  teoreetilisteks ja üldisteks õpiväljunditeks) kui raamistik; esitus- ja
+  pilliõppe oskuste jaoks Dave'i psühhomotoorne taksonoomia (1970);
+  muusikaliste hoiakute, väärtuste ja kunstilise väljenduse jaoks
+  Krathwohli afektiivne taksonoomia. Kuulmisoskuste (solfedžo, kuulamine)
+  jaoks võib kasutada Rifkini ja Stoeckeri muusikaõppe taksonoomiat.
+  https://aec-music.eu/publication/aec-learning-outcomes-2017-en/
+* Kõigil aladel: hoiakute ja väärtustega seotud õpiväljundite jaoks
+  Krathwohli afektiivne taksonoomia. Õpiväljundite keerukuse hindamiseks
+  sobib ka SOLO taksonoomia (Biggs ja Tang; vt Rutiku jt 2009).
+
+Bloomi taksonoomia puhul hinda, kui suur osa õppekava õpiväljunditest on
+kõrgema taseme (analüüsib, hindab, loob), et põhirõhk ei oleks madalamatel
+tasemetel. Teiste taksonoomiate puhul hinda samamoodi, kas õpiväljundid
+liiguvad õppe jooksul keerukamate tasemete poole.
+
+NB: Taksonoomia on abivahend, mitte eesmärk. Loovaladel ei ole hea tulemus
+ette teada (Orr ja Shreeve 2018, ptk 8). Õpiväljund peab olema hinnatav, kuid
+lubama erinevaid tulemusi. Täpsem tähendus antakse hindamiskriteeriumide,
+näidiste ja ühise hindamisaruteluga.
+
+
+### 3.2 Õpiväljundite sõnastus [HEA TAVA]
+
+Õpiväljund sisaldab:
+* tegusõna, mis väljendab õppija tegevust õppimise lõpus. Nt mõistab,
+  kasutab, seostab, analüüsib, hindab, juhib, loob…
+* sihitist ehk seda, millele tegevus on suunatud. Nt … valdkonna
+  põhimõtteid, põhitehnikaid, teooriaid…
+* määrsõna, mis väljendab õpiväljundi määra ja laadi. Nt … iseseisvalt,
+  põhjalikult, algtasemel, põhiosas, juhendatult…
+* määrsõna või fraasi, mis väljendab kasutamise konteksti. Nt … näitusel,
+  teoreetilistes olukordades, loomeprotsessis…
+
+Õpiväljundite sõnastamisel väldi võimalusel tegusõna "oskab" ning
+väljendeid "on suuteline", "on võimeline" jms.
+
+[HEA TAVA] Õpiväljund kirjeldab lävendi ehk miinimumtaseme, millega aine on
+läbitud. Kui õpiväljund kirjeldab tegelikult "hea" või "väga hea" taset, on
+see liiga kõrgel (Pilli 2009).
+
+
+### 3.3 Kontakttundide osakaal [EKA]
+
+NB: See on EKA sisereegel, mitte kõrgharidusstandardi nõue. Teiste
+kõrgkoolide kohta küsi nende reeglit.
+
+Üks kontakttund kestab 45 minutit (akadeemiline tund). EKA-s on
+kontakttundide maht 1 EAP kohta:
+* bakalaureuseõppe päevaõppes 12 kontakttundi;
+* bakalaureuseõppe sessioonõppes 8 kontakttundi;
+* magistriõppes 8 kontakttundi;
+* doktoriõppes 6 kontakttundi.
+
+
+## 4. Aineprogrammi struktuur [EKA]
+
+EKA-s kinnitab aineprogrammi igal aastal ainet õpetav õppejõud.
+Põhiandmed on:
+1. aine sisu;
+2. iseseisev töö;
+3. hindamismeetodid;
+4. hindamiskriteeriumid;
+5. kohustuslik ja/või soovituslik kirjandus.
+
+
+## 5. Kõrgharidusstandardi olulisimad punktid [KHS]
+
+Kokkuvõte Vabariigi Valitsuse 11.07.2019 määrusest nr 62
+"Kõrgharidusstandard". Täpse sõnastuse leiad Riigi Teatajast.
+
+1. Õppekava ülesehitus ja sisu vastavad õppekava eesmärkidele ja seatud
+   õpiväljunditele. Õppekava läbimiseks vajalikul tasemel omandatud
+   teadmisi, oskusi ja hoiakuid nimetatakse õpiväljunditeks. Õpiväljundid
+   on sõnastatud nii, et nende alusel on võimalik hinnata lõpetajate
+   teadmiste ja oskuste taset ning õppekava eesmärkide saavutamist.
+2. Õppekava on kooskõlas õppeasutuse arengukavast, põhikirjast või
+   põhimäärusest tulenevate tegevussuundadega ja nüüdisaegse õpikäsitusega.
+   Õppekava aitab kaasa õppeasutuse missiooni täitmisele ja eesmärkide
+   saavutamisele ning arvestab tööturu, ühiskonna ja sihtrühma vajadusi.
+3. Õppekavad ja õppe korraldamine on kooskõlas õppeasutuse sisemiste
+   nõuete ja heade tavadega ning riigisiseste ja rahvusvaheliste
+   kvaliteedinõuete ja -kokkulepetega.
+4. Õppekava eesmärgid ja õpiväljundid on võrdväärsed ja võrreldavad lisas 1
+   kirjeldatud kõrgharidustaseme õpete õpiväljunditega, vastavad kutseala
+   reguleerivate riigisiseste ja rahvusvaheliste õigusaktide nõuetele ja
+   suundumustele ning arvestavad kutsestandardis sätestatut.
+5. Õppekava koosneb moodulitest, mille ülesehitus võimaldab üliõpilastel
+   vajaduse korral kõrghariduse esimese ja teise astme õppes
+   spetsialiseeruda. Moodul on õppekava sisulise liigendamise ühik, mis
+   koondab õppeained eesmärgistatud kogumiks või koosneb ühest õppeainest.
+6. Õppekava on sidus ja ülesehituselt tervik. Õppekava nimetus ning
+   õppekava, moodulite ja õppeainete eesmärgid ja õpiväljundid on omavahel
+   kooskõlas.
+7. Õppekava rakendamisel kasutatavad õppe- ja hindamismeetodid ning
+   õppevahendid ja õpikeskkonnad on asjakohased, arvestavad õppijate
+   vajadusi ja toetavad õpiväljundite saavutamist.
+8. Läbiviidav õppetöö, sh iseseisev töö ja praktika, on sidus ja terviklik,
+   motiveerib õppijaid ennast arendama ja toetab lisaks erialastele
+   oskustele üldoskuste arendamist, mis aitavad tulla toime muutuva maailma
+   väljakutsetega.
+9. Vastuvõtuks avatud õppekavad tuleb viia standardiga vastavusse hiljemalt
+   2028/2029. õppeaastaks (§ 16¹).
+
+Kõrgharidusstandard Riigi Teatajas: https://www.riigiteataja.ee/akt/111082026002

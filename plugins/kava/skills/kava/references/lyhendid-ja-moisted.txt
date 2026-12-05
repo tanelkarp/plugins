@@ -1,0 +1,64 @@
+# Lühendid ja mõisted
+
+Üldised lühendid on kasutatavad kõigis kõrgkoolides. EKA lühendid kehtivad
+ainult Eesti Kunstiakadeemias. Kui kasutaja on teisest kõrgkoolist, küsi
+tema kõrgkooli süsteemide ja lühendite kohta.
+
+## Üldised lühendid ja mõisted
+
+* AEC: Euroopa muusikakõrgkoolide assotsiatsioon (Association Européenne des Conservatoires, Académies de Musique et Musikhochschulen)
+* ASTRA: institutsionaalne arendusprogramm teadus- ja arendusasutustele ja kõrgkoolidele Eestis
+* BA: bakalaureuseõpe
+* BFM: Tallinna Ülikooli Balti filmi, meedia ja kunstide instituut
+* CIRRUS: (Nordic-Baltic Network of Art and Design Education)
+* Cumulus: rahvusvaheline disaini-, kunsti- ja meediakõrgkoole ühendav assotsiatsioon (International Association of Universities and Colleges of Art, Design and Media)
+* EAP: Euroopa ainepunktisüsteemi õppemahu arvestusühik (1 EAP = 26 tundi), inglise keeles ECTS
+* ECTS: European Credit Transfer and Accumulation System, Euroopa ainepunktisüsteem
+* ELIA: Euroopa Kunstikõrgkoolide Koostöövõrgustik (European League of Art Institutes)
+* EMTA: Eesti Muusika- ja Teatriakadeemia
+* EMÜ: Eesti Maaülikool
+* ENG: ingliskeelne
+* EST: eestikeelne
+* ETAg: Eesti Teadusagentuur
+* ETIS: Eesti teadusinfosüsteem
+* HAKA: Eesti Hariduse Kvaliteediagentuur
+* HTM: Haridus- ja Teadusministeerium
+* KHS: kõrgharidusstandard
+* KUNO: Põhja- ja Baltimaade Kaunite Kunstide Hariduse Võrgustik (Nordic-Baltic Network of Fine Art Education)
+* MA: magistriõpe
+* Pallas: Tartu Kõrgem Kunstikool Pallas
+* PhD: doktoriõpe
+* Päevaõpe: õppevorm, mille sihtrühm on üliõpilased, kelle jaoks on õpingud põhitegevus, ja kus õppetöö toimub regulaarselt igal õppenädalal.
+* SAIS: Eesti sisseastumise infosüsteem
+* Sessioonõpe: õppevorm, kus õppetöö toimub õppesessioonidena, arvestades õppekava ja sihtrühma spetsiifikat, ning iseseisva töö osakaal õpitulemuste saavutamisel võib olla suurem kui päevaõppe üliõpilastel.
+* TA: teadus- ja arendustegevus
+* TAL: teadus-, arendus- ja loometegevus
+* TLÜ: Tallinna Ülikool
+* TTÜ: Tallinna Tehnikaülikool
+* TÜ: Tartu Ülikool
+* VKA: Tartu Ülikooli Viljandi kultuuriakadeemia
+* VÕTA: varasemate õpingute ja töökogemuse arvestamine
+* õa: õppeaasta
+* ÕIS: õppeinfosüsteem
+* ÕK: õppekava
+* ÕV: õpiväljundid
+* ÜE: üliõpilasesindus
+
+## Eesti Kunstiakadeemia (EKA) lühendid
+
+* AA: Eesti Kunstiakadeemia avatud akadeemia
+* AL: arhitektuur ja linnaplaneerimine, integreeritud õppekava (ka: arhitektuur ja linnaplaneerimine INT)
+* BKU: kunst, bakalaureuseõppe õppekava (ka: kunst, BA)
+* BMAT: moe-, tekstiili- ja aksessuaaridisain, bakalaureuseõppe õppekava (ka: moe-, tekstiili- ja aksessuaaridisain BA)
+* DKT: kunstiteadus ja visuaalkultuuri uuringud, doktoriõppekava (ka: kunstiteadus ja visuaalkultuuri uuringud PhD)
+* EKA wiki: Eesti Kunstiakadeemia siseveeb
+* EKA: Eesti Kunstiakadeemia
+* KKT: Eesti Kunstiakadeemia kunstikultuuri teaduskond
+* KTKDK: kultuuriteaduste ja kunstide doktorikool
+* KVI: Eesti Kunstiakadeemia kunstiteaduse ja visuaalkultuuri instituut
+* MIxD: Eesti Kunstiakadeemia interaktsioonidisain, rahvusvaheline magistriõppekava (ka: interaktsioonidisain MA)
+* MUKOLA: Eesti Kunstiakadeemia muinsuskaitse ja konserveerimise labor
+* Tahvel: EKA õppeinfosüsteem
+* TAO: Eesti Kunstiakadeemia teadus- ja arendusosakond
+* WD: Webdesktop, EKA dokumendihaldussüsteem (dok.artun.ee)
+* ÜTAK: Eesti Kunstiakadeemia üldteooriaainete keskus

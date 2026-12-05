@@ -1,0 +1,4 @@
+interface:
+  display_name: Kava
+  short_description: Loovalade õppekavade hindamise ja arendamise abiline
+  default_prompt: Palun hinda mu õppekava terviklikkust
