@@ -27,9 +27,10 @@ Kasuta näiteks nii:
 ## Millele see tugineb?
 
 - **Kõrgharidusstandard** ja selle lisa 1 (Riigi Teataja).
-- **Kava põhireeglid**: hindamiskriteeriumid, õpiväljundite sõnastamise reeglid ja erialade taksonoomiad (Bloom, Harrow, Dave, Krathwohl, SOLO; muusikas AEC Learning Outcomes 2017).
+- **Kava põhireeglid**: hindamiskriteeriumid, õpiväljundite sõnastamise reeglid ja erialade taksonoomiad.
+- **Taksonoomiad ja muusika raamistik**: Bloomi, SOLO, Harrow', Dave'i, Krathwohli ning Rifkini ja Stoeckeri taksonoomiate tasemed ja tegusõnad koos loovala näidetega; Euroopa muusikakõrgkoolide AEC õpiväljundite (2017) kokkuvõte.
 - **Juhendid**: „Õppekava arendamise juhendmaterjal“ (Rutiku jt 2009) ja ECTS Users' Guide (2015) täistekstina.
-- **Kirjandus omasõnaliste kokkuvõtetena**: Pilli (2009) „Väljundipõhine hindamine kõrgkoolis“, Orr ja Shreeve (2018) „Art and Design Pedagogy in Higher Education“ ja Faerm (2023) „Introduction to Design Education“. Raamatute teksti lisas ei ole.
+- **Kirjandus omasõnaliste kokkuvõtetena**: Pilli (2009) „Väljundipõhine hindamine kõrgkoolis“, Biggs ja Tang (2011) „Teaching for Quality Learning at University“, Orr ja Shreeve (2018) „Art and Design Pedagogy in Higher Education“ ja Faerm (2023) „Introduction to Design Education“. Raamatute teksti lisas ei ole.
 
 Täpsed allikad ja kasutustingimused: [NOTICE.md](NOTICE.md).
 
@@ -79,7 +80,7 @@ It is a plugin for AI assistants that helps curriculum leads and quality and stu
 
 It started as a custom GPT used by the participants of the KAVA Curriculum Development Incubator at the Estonian Academy of Arts. Made by Tanel Kärp.
 
-**Sources:** the higher education standard; Kava's own rules and field-specific taxonomies; the Estonian curriculum development guide (Rutiku et al. 2009) and the ECTS Users' Guide (2015) in full; and Kava's own summaries of Pilli (2009), Orr and Shreeve (2018) and Faerm (2023). The books themselves are not included. See [NOTICE.md](NOTICE.md).
+**Sources:** the higher education standard; Kava's own rules; an overview of field-specific taxonomies with Estonian verbs; a summary of the AEC Learning Outcomes 2017 for music; the Estonian curriculum development guide (Rutiku et al. 2009) and the ECTS Users' Guide (2015) in full; and Kava's own summaries of Pilli (2009), Biggs and Tang (2011), Orr and Shreeve (2018) and Faerm (2023). The books themselves are not included. See [NOTICE.md](NOTICE.md).
 
 **Install:**
 - Claude app: download `kava.zip` from [Releases](https://github.com/tanelkarp/plugins/releases) and upload it under **Customize → Skills**.

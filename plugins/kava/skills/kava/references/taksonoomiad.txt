@@ -1,0 +1,347 @@
+TAKSONOOMIAD ÕPIVÄLJUNDITE KIRJUTAMISEKS JA HINDAMISEKS
+
+MIS SEE FAIL ON
+Kava jaoks koostatud omasõnaline ülevaade taksonoomiatest, mida
+pohireeglid.txt (punkt 3.1) erialade kaupa soovitab. Iga taksonoomia juures
+on tasemed eesti keeles, lühike selgitus, tegusõnad õpiväljundite
+kirjutamiseks ja loovala näited. Tasemete eestikeelsed nimetused on Kava
+tõlked; kus Eestis on väljakujunenud termin, on kasutatud seda.
+
+Allikad: Bloomi (Anderson ja Krathwohl 2001), Harrow' (1972), Krathwohli
+afektiivse (1964) ja SOLO taksonoomia (Biggs ja Tang 2011) kirjeldused ning
+Rifkini ja Stoeckeri taksonoomia põhinevad algtekstidel. Simpsoni
+taksonoomia kirjeldus põhineb Harrow' ülevaatel ja Dave'i taksonoomia
+kirjeldus laialt avaldatud teisestel allikatel. Algtekste pluginas kaasas
+ei ole.
+
+KUIDAS TAKSONOOMIAT KASUTADA
+- Taksonoomia aitab valida õpiväljundi tegusõna ja kontrollida, kas
+  õpiväljundid liiguvad õppe jooksul keerukamate tasemete poole.
+- Õpiväljund kirjeldab lävendit. Taseme valik ütleb, mida kõik läbinud
+  peavad suutma; kõrgemat sooritust eristab hindamine (Pilli 2009).
+- Ühes õppekavas võib kasutada mitut taksonoomiat: teadmisi ja mõtlemist
+  Bloomi või SOLO järgi, tegemist ja esitamist psühhomotoorse
+  taksonoomia järgi, hoiakuid afektiivse taksonoomia järgi.
+- Taksonoomia on abivahend. Loovalal peab õpiväljund lubama erinevaid
+  tulemusi (Orr ja Shreeve 2018).
+- Rutiku jt (2009) juhend lubab tegusõnu "oskab" ja "on võimeline". Kava
+  reeglid soovitavad neid vältida, sest need ei ütle, mida õppija teeb
+  (pohireeglid.txt, punkt 3.2). Kõrgharidusstandardi lisa 1 kasutab
+  sissejuhatuses väljendit "on võimeline tõestama, et ta ..."; see on
+  lubatud sissejuhatusena, mitte õpiväljundi tegusõnana.
+
+
+1. BLOOMI TAKSONOOMIA (MUUDETUD VERSIOON)
+Anderson, L. W. ja Krathwohl, D. R. (toim.) (2001). A Taxonomy for
+Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of
+Educational Objectives. New York: Longman.
+Algne versioon: Bloom, B. S. (toim.) (1956).
+
+Sobib: kunstiteadus, teooria- ja ajalooained, uurimistöö, kõigi erialade
+teadmiste ja mõtlemise õpiväljundid.
+
+Muudetud versioonis on tasemete nimed tegusõnad ja kõige kõrgem tase on
+loomine (algversioonis oli tipus hindamine ja süntees). Eestikeelses
+2009. aasta juhendis on kasutatud algversiooni tasemeid. Iga taseme all on
+täpsemad kognitiivsed protsessid (kokku 19), mis aitavad tegusõna valida.
+
+Tasemed madalamast kõrgemani:
+1. Meenutamine – teadmise mälust esile toomine.
+   Protsessid: äratundmine, meenutamine.
+   Tegusõnad: nimetab, loetleb, tunneb ära, defineerib.
+   Näide: nimetab 20. sajandi disaini peamised voolud.
+2. Mõistmine – tähenduse loomine õpitavast.
+   Protsessid: tõlgendamine, näitlikustamine, liigitamine, kokkuvõtmine,
+   järeldamine, võrdlemine, selgitamine.
+   Tegusõnad: selgitab, tõlgendab, võrdleb, liigitab, teeb kokkuvõtte,
+   toob näiteid.
+3. Rakendamine – protseduuri kasutamine antud olukorras.
+   Protsessid: sooritamine (tuttav ülesanne), rakendamine (uus ülesanne).
+   Tegusõnad: kasutab, rakendab, teostab, lahendab.
+4. Analüüsimine – osadeks jaotamine ja osade omavaheliste ning terviku
+   seoste nägemine.
+   Protsessid: eristamine (oluline ebaolulisest), organiseerimine
+   (struktuuri leidmine), omistamine (autori eesmärgi või vaatepunkti
+   tuvastamine).
+   Tegusõnad: analüüsib, eristab, struktureerib, dekonstrueerib.
+   Näide: analüüsib teose kompositsiooni ja selle mõju vaatajale.
+5. Hindamine – otsustamine kriteeriumide või standardite alusel.
+   Protsessid: kontrollimine (sisemine järjekindlus), kritiseerimine
+   (välise kriteeriumi alusel).
+   Tegusõnad: hindab, põhjendab, kritiseerib, kaitseb, valib põhjendatult.
+   Näide: hindab oma projekti lahendusi lähteülesande kriteeriumide alusel.
+6. Loomine – osade ühendamine uueks sidusaks või toimivaks tervikuks.
+   Protsessid: genereerimine (hüpoteesid, alternatiivid), kavandamine
+   (lahenduse plaan), teostamine (tulemuse valmistamine).
+   Tegusõnad: loob, kavandab, kujundab, töötab välja, komponeerib,
+   püstitab (probleemi, hüpoteesi).
+   Näide: kujundab kontseptsioonist lähtudes tervikliku näituse.
+
+Loomise tase ja loovus: autorite järgi ei tähenda loomine ainult
+erakordset loovust. Siia kuuluvad ka ülesanded, mida kõik tudengid suudavad
+täita, nt oma sünteesi loomine kirjutades, maalides, skulptuuri tehes või
+ehitades. Kui õpiväljund nõuab originaalsust, tuleb ette öelda, mille
+suhtes see on originaalne: kas tudengi enda varasema töö või kursuse
+taseme suhtes. See on loovaladel oluline hindamisotsus.
+
+Muudetud versioon lisab teise mõõtme, teadmise liigi:
+- faktiteadmine (terminid, detailid, nt eriala sõnavara, noodikiri),
+- kontseptuaalne teadmine (liigitused, põhimõtted, teooriad, mudelid),
+- protseduuriline teadmine (eriala oskused ja tehnikad, nt akvarellitehnika,
+  ning kriteeriumid, millal mida kasutada),
+- metakognitiivne teadmine (strateegiad, teadmine ülesannete nõudmistest,
+  enesetundmine).
+Loovaladel on oluline metakognitiivne teadmine, sest see kannab
+refleksiooni ja oma praktika üle mõtlemist.
+
+Taksonoomiatabel joondamise kontrolliks: paiguta aine õpiväljundid,
+õppetegevused ja hindamisülesanded eraldi tabelisse (teadmise liik ×
+kognitiivne protsess). Kui need satuvad eri lahtritesse, ei ole aine
+joondatud. Autorid rõhutavad, et hindamine joondatakse õpiväljunditega,
+mitte vastupidi: küsimus "mida on väärt õppida" ei tohi asenduda
+küsimusega "mida on lihtne hinnata". Õppetegevus ei ole eesmärk omaette:
+kui fookus on tegevusel, võib tudeng nautida tegevust, kuid jätta õpitu
+omandamata.
+
+
+2. SOLO TAKSONOOMIA
+Biggs, J. B. ja Collis, K. F. (1982). Evaluating the Quality of Learning:
+The SOLO Taxonomy. New York: Academic Press. Kõrghariduses: Biggs, J. ja
+Tang, C. Teaching for Quality Learning at University (mitu väljaannet).
+
+Sobib: kõigi erialade õpiväljundite ja eriti hindamiskriteeriumide
+kirjutamiseks, sest tasemed kirjeldavad vastuse või töö struktuuri.
+
+Tasemed:
+1. Korrastamatus (prestructural) – tudeng ei ole teemast aru saanud.
+2. Üheplaanilisus (unistructural) – üks asjakohane aspekt.
+3. Mitmetahulisus (multistructural) – mitu aspekti, kuid omavahel
+   seostamata.
+4. Seostatus (relational) – aspektid on seotud tervikuks.
+5. Üldistatus (extended abstract) – tervik üldistatakse ja kantakse uude
+   valdkonda või olukorda.
+Tegusõnad tasemete kaupa: vt Rutiku jt 2009, tabel 2.
+Hindamiskriteeriumides sobib SOLO hästi lävendi (tavaliselt seostatus) ja
+kõrgemate hinnete (üldistatus) eristamiseks. Biggs ja Tang nimetavad SOLO
+tegusõnu treppideks: tähtsamatele teemadele seatakse kõrgem tase. Üldistatuse
+taseme vastused võivad olla ootamatud ja hindamine peab neile ruumi jätma
+(vt biggs-tang-2011-konstruktiivne-joondamine-votmeideed.txt).
+
+
+3. HARROW' PSÜHHOMOTOORNE TAKSONOOMIA
+Harrow, A. J. (1972). A Taxonomy of the Psychomotor Domain: A Guide for
+Developing Behavioral Objectives. New York: David McKay.
+
+Sobib: tegemise ja materjalitöö oskused (vabad kunstid, disain,
+arhitektuur, käsitöö), pilliõpe, etenduskunstid (tants, näitlemine).
+
+Harrow' taksonoomia järjestab liikumisega seotud käitumist kaasasündinud
+refleksidest kuni liikumise kaudu suhtlemiseni. Kaks madalamat taset
+puudutavad kaasasündinud ja lapseea liigutusi ning neile kõrghariduses
+õpiväljundeid ei kirjutata.
+
+Tasemed:
+1. Refleksliigutused. (Õpiväljundeid ei kirjutata.)
+2. Põhiliigutused – liikumine, paigal liigutused, haaramine ja
+   sõrmeosavus. (Õpiväljundeid ei kirjutata.)
+3. Tajuvõimed – kehataju ja ruumitaju, nägemisega eristamine (teravus,
+   jälgimine, visuaalne mälu, kujundi ja tausta eristamine), kuulmisega
+   eristamine, kompimisega eristamine ning silma ja käe koordinatsioon.
+   Tegusõnad: eristab, märkab, tajub, koordineerib.
+   Näide: eristab materjalide tekstuuri ja tooni erinevusi ning arvestab
+   neid materjali valikul.
+4. Füüsilised võimed – vastupidavus, jõud, painduvus, osavus.
+   (Kõrghariduses harva, nt tantsus, näitlemises või pikaajalises
+   käsitöös.)
+5. Oskuslikud liigutused – õpitud keerukad oskused, mida hinnatakse
+   meisterlikkuse astme järgi. Kolm alaliiki:
+   - lihtne kohanduv oskus: põhiliigutuse õpitud kohandus, kus töötab
+     osa kehast. Harrow' enda näited on käsitööoskused, saagimine,
+     klaverimäng ja muud peenmotoorika oskused;
+   - liitoskus: lisandub tööriista või vahendi valitsemine;
+   - keerukas kohanduv oskus: kogu keha, ootamatute signaalidega
+     kohanemine ja liikumine suures ruumis (nt akrobaatika, tants).
+   Iga alaliigi sees on meisterlikkuse aste: algaja, kesktase,
+   edasijõudnu, kõrge meisterlikkus. Taseme piiride määramiseks on vaja
+   täpseid hindamiskriteeriume.
+   Tegusõnad: teostab, valmistab, konstrueerib, kasutab (tööriista,
+   tehnikat), modelleerib, joonistab, mängib.
+   Näide: valmistab puidust maketi, kasutades töökoja tööriistu ohutult ja
+   täpselt (liitoskus, edasijõudnu tase).
+6. Mitteverbaalne suhtlus – suhtlemine liikumise kaudu. Kaks alaliiki:
+   - väljendusrikas liikumine: kehahoiak, žestid, näoilmed;
+   - tõlgendav liikumine: esteetiline liikumine (meisterlik ja pingutuseta
+     näiv sooritus) ja loov liikumine (liikumine, mis edastab vaatajale
+     sõnumi või on dünaamiline kujund ruumis, nt koreograafia).
+   Tegusõnad: väljendab, tõlgendab, kehastab, improviseerib, loob
+   (liikumise).
+   Näide: loob ja esitab liikumisjärjestuse, mis edastab vaatajale
+   tegelase siseseisundi.
+
+Kuidas Harrow't loovaladel kasutada:
+- Vabades kunstides, disainis ja arhitektuuris sobivad eelkõige tasemed 3 ja
+  5: tajuvõimed (nägemis- ja kompimistaju, silma ja käe koordinatsioon) ning
+  oskuslikud liigutused koos meisterlikkuse astmetega. Meisterlikkuse
+  astmed sobivad hästi tehniliste oskuste progressiooni kirjeldamiseks
+  aastate kaupa.
+- Tase 6 käsitleb liikumist kui kunsti. See sobib tantsule, näitlemisele ja
+  esitusele, kuid mitte joonistuse või vormi kaudu väljendamisele. Selle
+  jaoks kasuta Bloomi loomise taset või Simpsoni taksonoomiat.
+- Harrow' taksonoomial ei ole taset, mis kirjeldaks uue tegemisviisi
+  leiutamist. Loovala tegemisoskuste jaoks on seetõttu sageli sobivam
+  Simpsoni taksonoomia.
+
+Simpsoni psühhomotoorne taksonoomia
+Simpson, E. J. (1966/1972). The Classification of Educational Objectives in
+the Psychomotor Domain. (Kirjeldus põhineb Harrow' 1972. aasta ülevaatel.)
+Seitse taset: taju, valmisolek, juhendatud sooritus (jäljendamine ning
+katse ja eksitus), mehhanism (harjumuseks saanud sooritus), keerukas
+sooritus, kohandamine (oskuse muutmine uue olukorra jaoks) ja algatamine
+(origination: uute liikumis- või tegemismustrite loomine omandatud oskuse
+põhjal). Harrow' kriitika järgi ei ole kaks esimest taset otse jälgitavad
+ning kolmas ja neljas on veel õppimise faasid. Õpiväljundeid kirjutatakse
+seega peamiselt kolmele kõrgeimale tasemele. Loovaladel on just need
+olulised: keerukas sooritus, kohandamine ja algatamine.
+Tegusõnad kõrgematel tasemetel: teostab vabalt, kohandab, muudab, arendab
+edasi, leiutab, loob, kujundab.
+Näide: kohandab õpitud keraamikatehnikat uue materjali jaoks ja arendab
+selle põhjal oma töövõtte.
+
+
+4. DAVE'I PSÜHHOMOTOORNE TAKSONOOMIA
+Dave, R. H. (1970). Psychomotor levels. Teoses: Armstrong, R. J. (toim.),
+Developing and Writing Behavioral Objectives. Tucson: Educational
+Innovators Press.
+
+Sobib: muusika esitus- ja pilliõpe, ka teised oskused, mida õpitakse
+eeskuju ja harjutamise kaudu (nt näitlejatehnika, kalligraafia).
+(Kirjeldus põhineb teisestel allikatel; algteksti ei ole Kava koostamisel
+loetud.)
+
+Tasemed:
+1. Jäljendamine – teise sooritust jälgides ja järele tehes.
+   Tegusõnad: kordab, jäljendab, järgib.
+   Näide: mängib õpetaja näitamise järgi lõigu sama fraseeringuga.
+2. Juhendi järgi sooritamine (manipulation) – sooritab juhiste või
+   harjutamise toel, ilma vahetu eeskujuta.
+   Tegusõnad: sooritab, teostab juhendi järgi, harjutab.
+3. Täpsus – sooritab täpselt ja kontrollitult, vigu on vähe.
+   Tegusõnad: sooritab täpselt, kontrollib, parandab, demonstreerib.
+   Näide: esitab etüüdi stiilitruult ja intonatsiooniliselt puhtalt.
+4. Liigendamine (articulation) – ühendab mitu oskust ühtseks
+   koordineeritud tervikuks ja kohandab neid.
+   Tegusõnad: koordineerib, ühendab, kohandab, integreerib.
+   Näide: koordineerib oma partii ansamblis dirigendi ja kaasmängijatega.
+5. Loomulikustumine (naturalization) – oskus on automaatne ja vaba, nii et
+   tähelepanu jääb tõlgendusele.
+   Tegusõnad: esitab vabalt, valdab, loob, kujundab (oma tõlgenduse).
+   Näide: esitab kontserdikava veenvalt ja isikupärase tõlgendusega.
+
+
+5. KRATHWOHLI AFEKTIIVNE TAKSONOOMIA
+Krathwohl, D. R., Bloom, B. S. ja Masia, B. B. (1964). Taxonomy of
+Educational Objectives, Handbook II: Affective Domain. New York: David
+McKay.
+
+Sobib: kõigil erialadel hoiakute, väärtuste, huvide ja kunstilise
+identiteedi õpiväljundite jaoks. Muusikas soovitab Kava seda kunstiliste
+hoiakute ja väärtuste jaoks.
+
+Taksonoomia järjestuse aluseks on omaksvõtt (internalization): kui sügavalt
+on väärtus saanud osaks inimese käitumisest, alates millegi märkamisest kuni
+selleni, et väärtus juhib inimese elu. Autorite analüüsi järgi
+tähendavad õpieesmärkides sagedased sõnad "huvi", "hoiak", "väärtus" ja
+"väärtustamine" (appreciation) väga erinevaid asju, mõnikord lihtsalt
+märkamist, mõnikord sügavat pühendumist. Seetõttu ei piisa õpiväljundis
+sõnast "väärtustab": tuleb öelda, mis tasemel.
+
+Tasemed ja alaliigid:
+1. Vastuvõtmine – teadlikkus, valmisolek vastu võtta, valikuline
+   tähelepanu.
+   Tegusõnad: kuulab, märkab, pöörab tähelepanu.
+2. Reageerimine – nõustumine reageerima, valmisolek reageerida,
+   rahulolu reageerimisest.
+   Tegusõnad: osaleb, arutleb, vastab, annab tagasisidet.
+3. Väärtustamine – väärtuse aktsepteerimine, väärtuse eelistamine,
+   pühendumine.
+   Tegusõnad: põhjendab valikut, eelistab, toetab, väärtustab tegevuses.
+   Näide: põhjendab oma projektis materjalivalikut keskkonnamõju alusel.
+4. Organiseerimine – väärtuse mõtestamine, väärtussüsteemi kujundamine.
+   Tegusõnad: seostab, kaalub, sõnastab (oma seisukoha), lahendab
+   (väärtuskonflikti).
+   Näide: sõnastab oma kunstilise positsiooni ja seostab selle
+   ühiskondlike teemadega.
+5. Iseloomustamine väärtuse või väärtuste kogumi kaudu – üldine hoiak,
+   väärtused on osa identiteedist ja juhivad järjekindlalt tegevust.
+   Tegusõnad: tegutseb järjekindlalt, juhindub, kaitseb, esindab.
+
+Afektiivsete eesmärkide "erosioon": autorid täheldasid, et õppekavade
+algsetes eesmärkides on hoiakuid ja väärtusi sageli sama palju kui teadmisi,
+kuid aja jooksul need kaovad, sest neid ei hinnata ja neid on raske
+loengus õpetada. Alles jääb see, mida on lihtne hinnata. Hoiakute järgi
+hindeid panna peetakse sageli sobimatuks, sest väärtused on isiklikud ja
+tudeng võib lihtsalt öelda seda, mida õppejõud kuulda tahab.
+
+Mida see tähendab õppekava hindamisel:
+- Kõrgharidusstandardi lisa 1 sisaldab väärtusi (vastutustundlikkus,
+  eetilisus, jätkusuutlikkus, innovatsiooni ja ettevõtlikkuse
+  väärtustamine). Kontrolli, kas need on õppekavas päriselt õpetatud ja
+  hinnatud või ainult deklareeritud.
+- Sõnasta afektiivne õpiväljund nähtava tegevusena (põhjendab, sõnastab,
+  kaitseb, valib) ja hinda seda tegevust, mitte tudengi meelsust.
+- Hoiakute arengut saab toetada kujundava tagasiside, refleksiooni ja
+  õpimapiga ka siis, kui seda ei hinnata hindega.
+- Rutiku jt (2009) soovitavad hoiakuid õpiväljundina kasutada
+  ettevaatlikult; Biggs ja Tang (2011) soovitavad mitte nõuda igas aines
+  kõiki kolme valdkonda. Õppekava tasandil peavad väärtused aga nähtavad
+  olema.
+
+
+6. RIFKINI JA STOECKERI MUUSIKAÕPPE TAKSONOOMIA
+Rifkin, D. ja Stoecker, P. (2011). A Revised Taxonomy for Music Learning.
+Journal of Music Theory Pedagogy, 25, artikkel 5.
+https://doi.org/10.71156/2994-7073.1267
+
+Sobib: kuulmisoskused (solfedžo, kuulamine, muusikaline diktaat), muusika
+teooria praktilised ained.
+
+Autorid kohandasid Bloomi taksonoomiat muusika jaoks, sest muusika kulgeb
+ajas ja kuulmisoskused arenevad aeglasemalt kui kirjalik teooria.
+Erinevused Bloomist: alumisel tasemel on lühimälu (kuuldu tuleb meeles
+hoida), kõrgemal tasemel on improviseerimine ajasurve all ning õppimine on
+pigem spiraal kui redel: kõrgeim tase toidab järgmist õppeülesannet.
+
+Tasemed:
+1. Äratundmine – märkab, et muusikaline sündmus (motiiv, kontuur, akord)
+   kordub.
+   Tegusõnad: tunneb ära, märkab, osutab.
+2. Jäljendamine – laulab või mängib kuuldu järele.
+   Tegusõnad: kordab, laulab järele, mängib järele.
+3. Mõtestamine (conceptualize) – analüüsib kuuldut ja loob sellest vaimse
+   kaardi, nt nimetab astmed või funktsioonid.
+   Tegusõnad: analüüsib, nimetab, liigitab, seostab.
+4. Rakendamine – kasutab õpitut uues kontekstis, nt transponeerib või
+   kirjutab diktaadi.
+   Tegusõnad: transponeerib, kirjutab üles, tuvastab pikemas kontekstis.
+5. Improviseerimine – loob muusikat ajasurve all antud raamides.
+   Tegusõnad: improviseerib, loob kohapeal, varieerib.
+6. Hindamine – hindab oma loomingulist tulemust ja kasutab hinnangut
+   järgmises katses.
+   Tegusõnad: hindab, võrdleb, parandab, põhjendab.
+
+
+7. MILLIST KASUTADA – KOKKUVÕTE
+- Kunstiteadus ja teooria: Bloom (muudetud); hindamiskriteeriumides SOLO.
+- Vabad kunstid ja disain: tegemisoskusteks Harrow' tasemed 3 ja 5
+  (meisterlikkuse astmetega) või Simpson, kui oluline on uue tegemisviisi
+  loomine; kontseptsiooniks ja uurimiseks Bloom (eriti loomise tase);
+  kunstiliseks positsiooniks Krathwohl.
+- Arhitektuur: Harrow' tasemed 3 ja 5 ning Bloom.
+- Etenduskunstid (tants, teater): Harrow' tasemed 5 ja 6, Bloom
+  dramaturgia ja analüüsi jaoks, Krathwohl.
+- Muusika: raamistikuks AEC Learning Outcomes 2017 (vt
+  aec-2017-muusika-opivaljundid-kokkuvote.txt); esitusoskusteks Dave;
+  kuulmisoskusteks Rifkin ja Stoecker; hoiakuteks Krathwohl; teooriaks
+  Bloom.
+- Kõik erialad: hoiakute õpiväljundid Krathwohli järgi, sõnastatuna
+  nähtava tegevusena.

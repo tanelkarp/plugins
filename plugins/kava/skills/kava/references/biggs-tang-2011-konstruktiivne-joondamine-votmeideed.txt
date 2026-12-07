@@ -1,0 +1,202 @@
+ALLIKAS
+Biggs, J. ja Tang, C. (2011). Teaching for Quality Learning at University:
+What the Student Does (4. tr). Maidenhead: Society for Research into Higher
+Education ja Open University Press. ISBN 978-0-335-24275-7.
+
+MIS SEE FAIL ON
+Kava jaoks kirjutatud omasõnaline kokkuvõte raamatu nendest mõtetest, mis
+aitavad õppekava, moodulit ja ainet hinnata ning ümber kujundada. See ei ole
+tõlge ega väljavõte: tsitaate siin ei ole ja raamatu teksti pluginas kaasas
+ei ole. Peatükiviited aitavad kasutajal raamatust õige koha üles leida.
+
+KONTEKST
+- Raamat, millest pärineb konstruktiivse joondamise (constructive alignment)
+  mõiste. Seda kasutatakse kõrgkoolide õppekavaarenduses kogu maailmas ja
+  ka Eestis (vt Rutiku jt 2009; Pilli 2009).
+- Näited on peamiselt Hongkongi ja Austraalia ülikoolidest ning mitmelt
+  erialalt, sh näitlejaõpe, arhitektuur ja disain.
+
+
+1. KONSTRUKTIIVNE JOONDAMINE (ptk 6)
+
+Põhimõtted
+- Kaks alust: tudeng loob teadmise ise oma tegevuse kaudu (konstruktivism)
+  ning õpetamine ja hindamine on joondatud kavandatud õpiväljunditega.
+- Õpiväljund ütleb lisaks teemale ka seda, mida tudeng sellega teeb ja mis
+  tasemel. Selle ütleb tegusõna (nt reflekteerib, rakendab, kavandab).
+- Sama tegusõna peab olema nähtav kolmes kohas: õpiväljundis, õppetegevuses
+  ja hindamisülesandes. Õppetegevus peab panema tudengi seda tegusõna
+  tegema, mitte ainult kuulama, kuidas keegi teine seda teeb.
+- Erinevalt mõnest teisest väljundipõhisest mudelist ei ole joondamine
+  ainult hindamise ja õpiväljundi vahel, vaid läbib kogu süsteemi: õpiväljund,
+  õppetegevus, hindamisülesanne ja hindamiskriteerium toetavad üksteist.
+- Kui hindamine ei ole joondatud, leiavad tudengid tee pinnapealse
+  õppimiseni: nad õpivad seda, mida hinnatakse, mitte seda, mida taotleti.
+
+Konstruktiivne joondamine ja loovus (ptk 6, 9, 10, 12)
+- Konstruktiivne joondamine ei ole suletud ring. Autorid rõhutavad, et
+  õpetus ja hindamine peavad alati jätma ruumi soovitud, kuid
+  kavandamata õpitulemustele, sest need tekivad paratamatult, kui tudengil
+  on vabadus oma teadmist ise luua.
+- Väljundipõhine õpe on loovusega vastuolus ainult siis, kui õpiväljundid on
+  madala taseme ja koonduvad ühele õigele vastusele. Kõrgeima taseme
+  õpiväljundites on tegusõnad nagu kavandab, leiutab, loob, püstitab
+  hüpoteesi, reflekteerib. Sellisel juhul on õpiväljund ise avatud protsess
+  ja tulemus ei ole ette määratud.
+- Loovus on hästi arenenud teadmistebaasil põhinev avatud mõtlemine, mille
+  tulemus on mingil määral originaalne. Õppejõu ülesanne ei ole aidata
+  tudengil "olla loov", vaid aidata tal luua teoseid ja lahendusi, mis on
+  oma valdkonnas põhjendatud ja lisavad sellele midagi uut.
+- Loovust pärsivad õigete vastuste režiim ja hirmu õhkkond, kus tudeng ei
+  julge riskida ega katsetada. Loovust toetab usalduslik keskkond.
+- Koonduv ja hajuv mõtlemine (Guilford): mõlemad on vajalikud igas
+  kõrgetasemelises töös. Hindamises peab olema ka hajuvaid, avatud
+  ülesandeid, mis lasevad tudengil üllatada. Autorite kujundlik näide:
+  kui küsid ainult teemantide kohta, ei näe sa tudengi jade'i.
+- Loovust saab ja tuleb hinnata, kuid avatud ülesannetega ja olukorrale
+  asjakohastes raamides. Üks võimalus on lasta tudengil hinnata oma loovust
+  enda sõnastatud kriteeriumide järgi ja seda hinnangut jälgida.
+
+Mida see tähendab õppekava hindamisel
+- Kontrolli iga õpiväljundi kohta, kas sama tegevus on nähtav nii
+  õppetegevustes kui ka hindamisülesandes.
+- Kas loovalade kõrgema taseme õpiväljundid kasutavad avatud tegusõnu ja
+  kas hindamisülesanded jätavad ruumi kavandamata tulemustele?
+- Kas hindamiskriteeriumid on kirjeldatud nii, et need ei karista ootamatut,
+  kuid põhjendatud lahendust?
+
+
+2. TEADMISE LIIGID JA MÕISTMISE TASEMED (ptk 5)
+
+- Deklaratiivne teadmine: teadmine millegi kohta, mida saab sõnades
+  väljendada. Toimiv teadmine (functioning knowledge): teadmine, mis on tööle
+  pandud ja millel on teoreetiline alus. Need täiendavad teineteist.
+  Kutseõppes ja loovaladel on keskmes toimiv teadmine.
+- Lävendkontseptsioonid (Meyer ja Land): eriala võtmemõisted, mille
+  mõistmine muudab kogu valdkonna nägemist. Õppekava meeskond peaks need
+  ühiselt kindlaks tegema ja kokku leppima, kuidas neid õpetada.
+- Mõistmise sooritused: kui tudeng teemast päriselt aru saab, käitub ta
+  teisiti. Igal teemal on omad sooritused ja need tuleb õpetamisse sisse
+  ehitada.
+- SOLO taksonoomia (Biggs ja Collis) kirjeldab õpitulemuse struktuuri ja on
+  "tegusõnade trepp", mille abil määratakse õpiväljundi tase. Vt
+  taksonoomiad.txt ja Rutiku jt 2009, tabel 2.
+
+
+3. ÕPIVÄLJUNDITE KAVANDAMINE (ptk 7)
+
+Põhimõtted
+- Õpiväljundid on kolmel tasandil: lõpetaja pädevused (kõrgkooli
+  tasand), õppekava õpiväljundid ja aine õpiväljundid. Need joondatakse
+  ülalt alla.
+- Lõpetaja üldpädevusi (nt loovus, kriitiline mõtlemine, eetika) saab käsitleda
+  kas eraldi üldainetena või eriala sisse põimituna. Autorid eelistavad
+  põimimist: iga õppekava käsitleb üldpädevusi oma eriala sisu kaudu.
+  Eraldi üldaine on kvaliteedihindajale nähtavam, kuid oskus ei pruugi
+  kanduda erialasse. Põimitud pädevusi toetavad ka kõrgkooli kultuur ning
+  enese- ja vastastikhindamine ja õpimapp.
+- Aine õpiväljundite kirjutamise eel:
+  1. otsusta, millist teadmist aine arendab (deklaratiivne või toimiv);
+  2. vali teemad, kuid hoidu katmise lõksust: suurim mõistmise vaenlane on
+     soov kõike läbi võtta;
+  3. otsusta, miks teemat õpetatakse, ja sellest lähtuvalt mõistmise tase.
+     Tähtsamatele teemadele seatakse kõrgem tase kui vähemtähtsatele.
+- Aines peaks olema kuni viis-kuus õpiväljundit. Rohkem õpiväljundeid
+  killustab aine tervikpilti ja muudab joondamise raskeks. Kui teemasid on
+  palju, kirjuta teemasid ühendavad õpiväljundid või lase tudengil valida
+  teema, mille kaudu ta õpiväljundi saavutamist näitab.
+- Väldi üleliigseid tegusõnu: kui tudeng oskab selgitada, oskab ta ka
+  kirjeldada, seega "kirjeldab ja selgitab" on üleliigne.
+- Ära kehtesta ainetele kohustuslikku teadmiste, oskuste ja hoiakute
+  proportsiooni ega nõua, et igas aines oleksid kõik kolm valdkonda
+  (kognitiivne, afektiivne, psühhomotoorne). Õppekava tasandil on kasulik
+  kõiki kolme meeles pidada, kuid aine tasandil otsustab nende vajaduse
+  õppekava meeskond.
+- Levinud viga: alustatakse teemadest ja kirjutatakse igaühe kohta õpiväljund.
+  Parem on alustada sellest, miks ainet õpetatakse.
+
+Mida see tähendab õppekava hindamisel
+- Kas aines on kuni viis-kuus õpiväljundit ja kas need annavad aine
+  tervikpildi?
+- Kas õpiväljundite tase vastab teema tähtsusele?
+- Kas lõpetaja üldpädevused on õppekavas põimitud erialasse ja kas nende
+  arendamine on ainetes nähtav?
+- Kas õppekava meeskond on eriala lävendkontseptsioonid kokku leppinud?
+
+
+4. ÕPPETEGEVUSED (ptk 8–9)
+
+- Õppetegevus valitakse õpiväljundi tegusõna järgi. Näiteks "rakendab"
+  vajab juhtumeid, rühmatööd ja praktikat, kus tudeng ise rakendab.
+- Loovust käivitavad õppetegevused, mis lähtuvad avatud tegusõnast (nt
+  ideede genereerimine rühmas, millele järgneb iseseisev arendus ja
+  vastastikune tagasiside). Igal erialal on oma viis: inseneriõppe
+  "kavandab" on teistsugune kui loova kirjutamise "loob tegelase".
+- Raamatus on näitlejaõppe näide (Central Saint Martins), kus õpiväljund
+  on tegelase loomine ja usutavate suhete loomine ning õppetegevus on
+  privaatne proov, refleksioon ja töötoad. Joondus on sees tegevuses
+  endas: tegemine ja selle üle mõtlemine on seotud.
+- Elukestvat õpet toetavad infopädevus, ennastjuhtiv refleksioon ja
+  õpioskused.
+
+
+5. HINDAMINE (ptk 10–12)
+
+Põhimõtted
+- Hindamise kaks eesmärki: kujundav (tagasiside õppimise ajal) ja
+  kokkuvõttev (kui hästi on õpitud). Kujundav hindamine on hea õpetamise
+  alus.
+- Tagasimõju (backwash): tudengid peavad hindamist tegelikuks õppekavaks.
+  Joondatud süsteemis tugevdab hindamine õppimist, joondamata süsteemis
+  suunab see pinnapealsele õppimisele.
+- Mõõtmismudel (tudengite võrdlemine, hindamine kõvera järgi, punktide
+  liitmine) saadab tudengitele vale sõnumi. Standardimudel kirjeldab ette,
+  milline sooritus vastab millisele hindele, ja nõuab õppejõult
+  otsustusvõimet.
+- Normipõhine ja kriteeriumipõhine hindamine erinevad selle poolest, kas
+  hindamise standardid on olemas enne hindamist või tekivad tudengite
+  omavahelisest võrdlemisest.
+- Hindamisülesanne on tõendusallikas õpiväljundi saavutamise kohta. Ühe
+  õpiväljundi kohta võib olla mitu tõendit ja üks ülesanne võib tõendada
+  mitut õpiväljundit. Ülesanded peavad olema tudengitele ja õppejõududele
+  jõukohased.
+- Ülesannet saab hinnata kolmel viisil: punktidega, analüütiliselt
+  (komponendid eraldi maatriksiga) või terviklikult. Autorite meelest on
+  kõige loogilisem hinnata otse õpiväljundit, kasutades eri ülesannetest
+  saadud tõendeid ja iga õpiväljundi jaoks koostatud maatriksit.
+- Tervikliku hindamise jaoks on vaja raamistikku, mis näitab osade ja
+  terviku suhet; SOLO sobib selleks hästi.
+- Toimivat teadmist hinnatakse ülesannetega, mis on lähedal päriselule:
+  projektid, juhtumianalüüsid, refleksioonipäevikud, õpimapid ja
+  lõpuprojektid. Kõrgetasemelist toimivat teadmist ei kanna sageli üks aine,
+  vaid mitu ainet või kogu õppekava. Siis on vaja kokkuvõtvat (sünoptilist)
+  hindamist, nt õpimappi või lõpuprojekti (capstone).
+- Enese- ja vastastikhindamine ning õpimapp, kus tudeng ise väidab ja
+  tõendab oma õppimist, sobivad eriti üldpädevuste hindamiseks.
+
+Mida see tähendab õppekava hindamisel
+- Kas hindamine põhineb ette kirjeldatud standarditel, mitte tudengite
+  võrdlemisel ega punktide summal?
+- Kas õppekavas on vähemalt üks sünoptiline hindamine (õpimapp, lõpuprojekt,
+  lõputöö), mis näitab mitme õpiväljundi koosmõju?
+- Kas hindamismaatriksid on seotud õpiväljunditega?
+
+
+6. ÕPIKESKKOND JA RAKENDAMINE (ptk 3–4, 13)
+
+- Konstruktiivse joondamise rakendamine eeldab institutsiooni tuge ja
+  usalduslikku kultuuri (autorite terminites Y-teooria kliima), kus
+  õppejõud ja tudengid saavad katsetada. Kontrollile ja karistamisele
+  rajatud kultuur (X-teooria) pärsib nii head õpetamist kui ka loovust.
+- Õppejõud arenevad refleksiooni kaudu, küsides, mis on nende õpetamise
+  aluseks olevad eeldused ja kas need toetavad tudengite õppimist.
+
+
+KUIDAS KAVA SEDA FAILI KASUTAB
+- Konstruktiivse joondamise kontrollimisel: õpiväljund, õppetegevus ja
+  hindamisülesanne peavad kandma sama tegevust.
+- Loovalade pinge lahendamisel (vt ka Orr ja Shreeve 2018): avatud
+  tegusõnad kõrgemal tasemel ja hindamine, mis jätab ruumi kavandamata
+  tulemustele.
+- Viitamisel kirjuta näiteks "Biggsi ja Tangi (2011, ptk 7) järgi" ja anna
+  mõte edasi oma sõnadega.

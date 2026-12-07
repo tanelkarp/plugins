@@ -28,7 +28,8 @@ alati lahus hoida:
   mis aitavad muutuva maailmaga toime tulla (tulevikuoskused);
 * [HEA TAVA] õpiväljundid on õigesti sõnastatud (punkt 3.2);
 * [HEA TAVA] õpiväljundite hulk on aine mahu kohta mõistlik. Levinud soovitus
-  on 4–6 õpiväljundit aine kohta (Biggs ja Tang; Pilli 2009); Faerm (2023)
+  on 4–6 õpiväljundit aine kohta; Biggs ja Tang (2011) soovitavad kuni
+  viit-kuut (vt ka Pilli 2009); Faerm (2023)
   peab mõistlikuks 3–6. Rohkemate õpiväljundite hindamine muutub raskeks.
   Kui kõrgkoolil on oma reegel õpiväljundite arvu ja EAP-de seose kohta,
   järgi seda ja küsi selle kohta kasutajalt.
@@ -66,12 +67,20 @@ EKA-s koostatakse õppeaine põhiandmete kohta ainekaart. Põhiandmed on:
 ### 3.1 Õpiväljundid ja taksonoomiad [HEA TAVA]
 
 Õpiväljundite kirjutamisel ja hindamisel kasuta erialale sobivat
-taksonoomiat. Soovitused:
+taksonoomiat. Tasemed, tegusõnad ja näited on failis taksonoomiad.txt,
+AEC raamistiku kokkuvõte failis aec-2017-muusika-opivaljundid-kokkuvote.txt.
+Soovitused:
 * Kunstiteadus ja teooriaained: Bloomi taksonoomia (muudetud versioon,
   Anderson ja Krathwohl 2001).
-* Vabad kunstid: Harrow' psühhomotoorne taksonoomia (1972).
-* Disain: Harrow' psühhomotoorne taksonoomia (1972).
+* Vabad kunstid: Harrow' psühhomotoorne taksonoomia (1972), eelkõige
+  tajuvõimete ja oskuslike liigutuste tasemed koos meisterlikkuse
+  astmetega. Kui oluline on uue tegemisviisi loomine, sobib Simpsoni
+  psühhomotoorne taksonoomia (kohandamine, algatamine).
+* Disain: nagu vabad kunstid; kontseptsiooni ja uurimise jaoks Bloomi
+  loomise tase.
 * Arhitektuur: Harrow ja Bloom.
+* Etenduskunstid (tants, teater): Harrow, sh mitteverbaalse suhtluse tase
+  (liikumine kui väljendus), ning Bloom.
 * Muusika: AEC Learning Outcomes 2017 (Euroopa muusikakõrgkoolide
   assotsiatsiooni õpiväljundid kolmele õppeastmele, jaotatud praktilisteks,
   teoreetilisteks ja üldisteks õpiväljunditeks) kui raamistik; esitus- ja
@@ -82,7 +91,7 @@ taksonoomiat. Soovitused:
   https://aec-music.eu/publication/aec-learning-outcomes-2017-en/
 * Kõigil aladel: hoiakute ja väärtustega seotud õpiväljundite jaoks
   Krathwohli afektiivne taksonoomia. Õpiväljundite keerukuse hindamiseks
-  sobib ka SOLO taksonoomia (Biggs ja Tang; vt Rutiku jt 2009).
+  sobib ka SOLO taksonoomia (Biggs ja Tang 2011; vt Rutiku jt 2009).
 
 Bloomi taksonoomia puhul hinda, kui suur osa õppekava õpiväljunditest on
 kõrgema taseme (analüüsib, hindab, loob), et põhirõhk ei oleks madalamatel

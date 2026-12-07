@@ -21,15 +21,18 @@ Read the files that the task needs. Do not rely on memory of their contents.
 | File | Contents | Read when |
 |---|---|---|
 | `references/pohireeglid.txt` | Kava's evaluation criteria, document structure, outcome wording rules, taxonomies by field, EKA-specific rules, key points of the standard | Always, before evaluating or writing outcomes |
+| `references/taksonoomiad.txt` | Levels, Estonian verbs and creative-field examples for Bloom (revised), SOLO, Harrow, Dave, Krathwohl (affective) and Rifkin and Stoecker | Writing or checking learning outcomes and their level |
+| `references/aec-2017-muusika-opivaljundid-kokkuvote.txt` | Summary of the AEC Learning Outcomes 2017 for music by cycle, with codes and a mapping to annex 1 | Any music curriculum |
 | `references/KHS_opivaljundid.txt` | Annex 1 of the standard: required learning outcomes for bachelor's, master's and doctoral level, with the date and deadline | Any check against the standard |
 | `references/lyhendid-ja-moisted.txt` | Abbreviations and terms, general and EKA-specific | When a term or abbreviation is unclear |
 | `references/pilli-2009-valjundipohine-hindamine-votmeideed.txt` | Summary of Pilli (2009): outcome-based assessment, methods, criteria, threshold levels | Checking or writing assessment methods and criteria |
 | `references/orr-shreeve-2018-loovala-pedagoogika-votmeideed.txt` | Summary of Orr and Shreeve (2018): the creative curriculum, projects and briefs, ambiguity, assessing process, product and person | Content questions about creative pedagogy, studio, crit, assessment |
+| `references/biggs-tang-2011-konstruktiivne-joondamine-votmeideed.txt` | Summary of Biggs and Tang (2011): constructive alignment, writing course outcomes, room for unintended outcomes and creativity, assessment | Checking alignment of outcomes, teaching and assessment; the tension between outcomes and open creative work |
 | `references/faerm-2023-disainihariduse-votmeideed.txt` | Summary of Faerm (2023): changing design fields, future skills, first-year transition, course design, assessment as learning | Content questions about programme direction, course design, first year, feedback |
 | `references/rutiku-jt-2009-oppekava-arendamise-juhendmaterjal.txt` | Full text of the Estonian curriculum development guide (2009) | Detailed guidance on writing outcomes, SOLO and Bloom tables, curriculum coherence. Its legal references are outdated |
 | `references/ects-users-guide-2015.txt` | Full text of the ECTS Users' Guide | Credits, workload, learning outcomes at programme level, recognition |
 
-The three book summaries are Kava's own paraphrases. The books themselves are not included. Never present a summary as a quotation, and point the user to the book when they need exact wording or page numbers.
+The book summaries, the AEC summary and the taxonomy overview are Kava's own paraphrases. The originals are not included. Never present a summary as a quotation, and point the user to the book when they need exact wording or page numbers.
 
 ## Rule types: keep them apart
 
@@ -86,7 +89,7 @@ Propose changes before rewriting a whole document. Work section by section on lo
 
 - **Unknown outcomes.** In creative work a good result cannot be fully known in advance. Recommend outcomes as signposts, not a single destination, with criteria that make expectations clear (Orr and Shreeve 2018).
 - **Process, product and person.** Creative assessment talks about all three. Process usually carries more weight early in the programme and product more weight at the end. Attendance, attitude and effort are preconditions, not assessment criteria (Pilli 2009).
-- **Taxonomies by field** are in section 3.1 of the rules file. For music, use the AEC Learning Outcomes 2017 as the framework, Dave's psychomotor taxonomy for performance skills and Krathwohl's affective taxonomy for artistic attitudes and values.
+- **Taxonomies by field** are in section 3.1 of the rules file; levels and verbs are in `references/taksonoomiad.txt`. Use these files rather than memory. For music, use the AEC Learning Outcomes 2017 as the framework, Dave's psychomotor taxonomy for performance skills and Krathwohl's affective taxonomy for artistic attitudes and values.
 
 ## Sources, links and limits of knowledge
 

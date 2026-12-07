@@ -1,0 +1,164 @@
+ALLIKAS
+AEC (2017). AEC Learning Outcomes 2017. Brüssel: Association Européenne des
+Conservatoires, Académies de Musique et Musikhochschulen (Euroopa
+muusikakõrgkoolide assotsiatsioon).
+Lehekülg: https://aec-music.eu/publication/aec-learning-outcomes-2017-en/
+PDF (inglise keeles): https://aec-music.eu/media/2021/05/aec-learning-outcomes-2017-english_20171218113003.pdf
+
+MIS SEE FAIL ON
+Kava jaoks kirjutatud omasõnaline kokkuvõte AEC õpiväljundite raamistikust.
+Õpiväljundite täpset sõnastust siin ei ole; selle leiab PDF-ist. Kui
+kasutaja tahab viidata konkreetsele õpiväljundile, kasuta selle koodi
+(nt 1.A.7) ja suuna ta originaali juurde.
+
+MIS ON AEC ÕPIVÄLJUNDID
+- Euroopa muusikakõrgkoolide ühine õpiväljundite raamistik kolmele
+  õppeastmele (bakalaureus, magister, doktor), mis seob muusikaõppe Bologna
+  protsessi ja Dublini kirjeldustega.
+- Õpiväljundid on jagatud kolme rühma:
+  A – praktilised ehk oskustepõhised,
+  B – teoreetilised ehk teadmistepõhised,
+  C – üldised (generic) ehk ülekantavad pädevused.
+- Koodi esimene number on õppeaste, täht rühm ja viimane number ainult
+  viitamiseks (see ei näita tähtsust). Näiteks 2.C.6 on magistriõppe
+  üldpädevus number 6.
+- Bakalaureuseõppes on 19 praktilist, 16 teoreetilist ja 16 üldist
+  õpiväljundit, magistriõppes 15, 12 ja 16. Doktoriõppes on praktilised ja
+  teoreetilised koos (3.A.1–3.A.8 ja 3.B.1–3.B.4) ning üldisi on 6.
+
+KUIDAS AEC SOOVITAB NEID KASUTADA (raamistiku 4. osa)
+- Raamistik on inspiratsiooniallikas, mitte mall, mida kopeerida.
+- Ükski õpiväljund ei ole kohustuslik, kuid kõrgkool peaks iga õpiväljundi
+  läbi kaaluma.
+- Õppekava õpiväljundid peavad lähtuma kõrgkooli visioonist, missioonist ja
+  strateegiast ning olema kirjutatud selges ja lihtsas keeles, mis toetab ka
+  läbipaistvaid vastuvõtu- ja hindamiskriteeriume.
+- Õpiväljundid sõnastatakse dialoogis tudengite, õppejõudude, juhtide ja
+  tööandjatega.
+- Kuna raamistik on kõigile erialadele ühine, peab kõrgkool kirjutama oma
+  erialaspetsiifilised õpiväljundid (nt interpretatsioon, kompositsioon,
+  muusikapedagoogika) ja võib kasutada ka teisi olemasolevaid raamistikke.
+- Ettevõtlikkust mõistetakse laialt: nii äri- ja juhtimisoskusi kui ka
+  loovust, algatusvõimet ja usku endasse.
+- Raamistik toetab õppekava ülevaatust, dialoogi huvirühmadega,
+  rahvusvahelist mobiilsust ja kvaliteedi tagamist.
+
+
+BAKALAUREUSEÕPE (1. aste)
+
+A – praktilised oskused (1.A.1–1.A.19), teemade kaupa:
+- muusika esitamine, loomine või produtseerimine oma eriala nõuete järgi;
+  tõhusad harjutamis- ja prooviharjumused; meisterlikkus esindusliku
+  repertuaari ja stiilide ulatuses (1.A.1–1.A.3);
+- muusikalise materjali lugemine, teostamine ja meeldejätmine nii noodist
+  kui ka kuulmise järgi; ansamblimäng ja koostöö, ka teiste aladega;
+  improvisatsioon (1.A.4–1.A.6);
+- oma kunstilise praktika kriitiline mõtestamine; olemasolevate uuringute ja
+  esituspraktikate kasutamine ja kahtluse alla seadmine (1.A.7–1.A.8);
+- ideede edastamine suuliselt, digitaalselt ja praktiliselt nii erialastele
+  kui ka laiadele kuulajatele; digitehnoloogia kasutamine õppimiseks,
+  loomiseks, salvestamiseks ja levitamiseks; oma töö tutvustamine uues
+  meedias (1.A.9–1.A.12);
+- esinemisoskus, enesejuhtimine ja kohanemine eri esinemispaikade ja
+  -olukordadega (1.A.13–1.A.14);
+- oma õppimise mõtestamine ja arendamine; teiste õppimise ja loometöö
+  toetamine või juhtimine; töö eri publiku ja osalejatega (1.A.15–1.A.17);
+- muusiku füüsilise ja vaimse tervise teadvustamine ja hoidmine (1.A.18);
+- kunstiliste projektide arendamine ja professionaalne esitlemine
+  tellijatele ja publikule (1.A.19).
+
+B – teoreetilised teadmised (1.B.1–1.B.16), teemade kaupa:
+- eriala praktikad, vormid, materjalid, tehnoloogiad ja tehnikad;
+  muusika teoreetiline ja ajalooline kontekst ning esitustraditsioonid
+  (1.B.1–1.B.2, 1.B.5);
+- repertuaari tundmine ja selle põhjal uute stiilide omandamine;
+  improvisatsiooni alused (1.B.3–1.B.4, 1.B.6);
+- loovate, kriitiliste ja refleksiivsete protsesside tundmine; info
+  leidmine raamatukogudest, arhiividest ja muudest allikatest
+  (1.B.7–1.B.8);
+- ideede esitamise strateegiad, kommunikatsiooniteooria ja
+  tehnoloogia võimalused (1.B.9–1.B.11);
+- muusiku roll ühiskonnas, töökeskkonnad ja muusikaturgude nõuded;
+  eriala majanduslikud, ärilised ja õiguslikud küsimused, sh
+  intellektuaalomand (1.B.12–1.B.14, 1.B.16);
+- õpetamise põhimõtted, mis toetavad muusikalist loovust ja õppimist
+  (1.B.15).
+
+C – üldpädevused (1.C.1–1.C.16), teemade kaupa:
+- iseseisev ja süsteemne analüüs, enesemotivatsioon ja elukestev õpe,
+  lahendustele suunatud mõtlemine (1.C.1–1.C.3);
+- kuulamine, koostöö ja konstruktiivne arvamuse avaldamine; paindlikkus ja
+  oskuste ülekandmine uutesse olukordadesse (1.C.4–1.C.6);
+- loov, kriitiline ja refleksiivne mõtlemine; loov reageerimine teiste
+  ideedele ja tagasisidele (1.C.7–1.C.8, 1.C.11);
+- tehnoloogia kasutamine ja enda professionaalne esitlemine (1.C.9–1.C.10);
+- sotsiaalsete, kultuuriliste ja eetiliste küsimuste mõtestamine kohalikust
+  rahvusvahelise tasandini; meeskonnatöö, läbirääkimised ja juhtimine;
+  teiste vajadustega arvestamine (1.C.12–1.C.14);
+- kutsetöö füüsiliste ja psühholoogiliste nõudmiste teadvustamine ja
+  heaolu hoidmine; pikaajaline vaade oma kunstilisele arengule
+  (1.C.15–1.C.16).
+
+
+MAGISTRIÕPE (2. aste)
+Samad teemad kõrgemal tasemel. Lisandub või tugevneb:
+- kõrge professionaalse taseme esitus või looming, väljakujunenud
+  muusikaline identiteet ja oma kunstilised ideed; kas lai stiiliulatus
+  või eristuv isikupärane hääl ühes stiilis (2.A.1–2.A.4);
+- juhtroll ansamblis ja koostöös; väga vaba improvisatsioon (2.A.5–2.A.6);
+- ideede ja protsesside uurimine ja hindamine oma praktikas; pikem
+  iseseisev projekt kõrgtasemel uurimis- ja esitlusmeetoditega
+  (2.A.7, 2.B.7, 2.B.9);
+- asjatundlik suhtlus erialase ja laia publikuga; kontserdikavade
+  koostamine eri kontekstidesse (2.A.8, 2.A.10, 2.B.5);
+- õpetamine: õppijate vajaduste märkamine ja teooria muutmine praktiliseks
+  õppetegevuseks; pedagoogikateooriad (2.A.11, 2.A.13, 2.B.11);
+- uurimiseetika ja mitmekesisuse austamine (2.A.14);
+- oma kutsevälja sügav tundmine ja plaan selles tegutsemiseks (2.A.15,
+  2.B.12);
+- üldpädevustes: kriitiline mõtlemine, iseseisev põhjendatud otsustamine
+  piiratud info korral, eri kontekstide teadmiste ühendamine, teooria ja
+  praktika sidumine, projektide algatamine, töö mitmekultuurilises
+  keskkonnas, heaoluteadlikkus ja avatus elukestvale arengule
+  (2.C.1–2.C.16).
+
+
+DOKTORIÕPE (3. aste)
+- uurimisküsimuste püstitamine oma praktikast või valdkonnast uue teadmise
+  loomiseks; uurimisprojekti kavandamine ja juhtimine, sh meetodid,
+  rahastus ja riskid (3.A.1–3.A.2);
+- kolleegide toetamine ja juhtimine, mõju praktikale ja poliitikale
+  (3.A.3);
+- enda ja teiste uurimistöö kriitiline hindamine; tulemuste sotsiaalse,
+  kultuurilise, eetilise ja majandusliku väärtuse hindamine (3.A.4–3.A.5);
+- originaalsete teadmiste ja uuenduslike lahenduste dokumenteerimine ja
+  näitamine oma muusikalises praktikas (3.A.6);
+- uurimistöö mõju eri sihtrühmadele ja tulemuste kättesaadavaks tegemine;
+  uue teadmise edasine kasutamine (3.A.7–3.A.8);
+- valdkonna tipptaseme tundmine ja hoidmine, kirjanduse ja allikate
+  käsitlemine, sobivad uurimis- ja levitamismeetodid, eetilised,
+  õiguslikud ja omandiküsimused (3.B.1–3.B.4);
+- üldpädevustes: teadusausus, originaalsed lahendused, osalemine uurimis- ja
+  loomekogukonnas ning kriitika vastuvõtmine, võrdsust ja mitmekesisust
+  arvestav koostöö, mõjus uurimistöö ja selle tutvustamine, sihikindlus
+  (3.C.1–3.C.6).
+
+
+SEOS KÕRGHARIDUSSTANDARDI LISAGA 1 (Kava tähelepanek)
+AEC raamistik ja standardi lisa 1 kattuvad paljuski. Muusika õppekava
+hindamisel tasub mõlemad kaardistada ühte tabelisse. Mõned vasted:
+- lisa 1: teoreetilised lähtekohad ja arengusuunad → AEC 1.B.1–1.B.2;
+- lisa 1: selgitab teemasid eri kultuurikeskkondades, kohandab
+  suhtlusstiili → AEC 1.A.9–1.A.10, 1.C.12;
+- lisa 1: iseseisvalt ja meeskonnas, innovatsioon ja ettevõtlikkus →
+  AEC 1.A.5, 1.A.19, 1.C.4, 1.C.13;
+- lisa 1: pingeolukorrad, füüsiline ja vaimne tervis → AEC 1.A.18, 1.C.15;
+- lisa 1: digi- ja tehnilised vahendid → AEC 1.A.11–1.A.12, 1.C.9;
+- lisa 1: õpieesmärgid, oma õpi- ja karjääritee → AEC 1.A.15, 1.C.2,
+  1.C.16;
+- lisa 1: jätkusuutlikkus → AEC 2017 raamistikus seda Kava lugemise järgi
+  eraldi ei rõhutata; muusika õppekavas tuleb see eraldi läbi mõelda;
+- magistriõppe lisa 1: teiste õppimise toetamine → AEC 2.A.11, 2.A.13;
+- doktoriõppe lisa 1: originaalsed teadustulemused või loometööd
+  rahvusvahelisele auditooriumile → AEC 3.A.6–3.A.7, 3.C.5.
+Vasted on Kava tõlgendus, mitte AEC ega standardi ametlik seisukoht.

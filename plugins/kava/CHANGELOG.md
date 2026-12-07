@@ -1,5 +1,14 @@
 # Muudatused / Changelog
 
+## 1.0.1 – 2026-12
+
+- Uus fail taksonoomiatega: Bloom (muudetud), SOLO, Harrow, Dave, Krathwohl (afektiivne) ning Rifkin ja Stoecker – tasemed, eestikeelsed tegusõnad ja loovala näited. Kava ei pea neid enam mälu järgi meenutama.
+- Uus kokkuvõte AEC muusikaõppe õpiväljunditest (2017) õppeastmete kaupa koos koodide ja vastavustega kõrgharidusstandardi lisale 1.
+- Uus kokkuvõte Biggsi ja Tangi raamatust „Teaching for Quality Learning at University“: konstruktiivne joondamine, õpiväljundite kirjutamine, ruum kavandamata tulemustele ja loovusele, hindamine.
+- Taksonoomiad on kontrollitud algtekstide järgi. Harrow' soovitus on täpsustatud: vabades kunstides, disainis ja arhitektuuris sobivad tema tajuvõimete ja oskuslike liigutuste tasemed, kõrgeim tase (mitteverbaalne suhtlus) puudutab liikumist kui kunsti ehk tantsu ja näitlemist. Uue tegemisviisi loomise jaoks lisandus Simpsoni taksonoomia.
+
+New taxonomy overview (levels, Estonian verbs and creative-field examples for revised Bloom, SOLO, Harrow, Dave, Krathwohl's affective domain, and Rifkin and Stoecker) and a summary of the AEC Learning Outcomes 2017 for music, mapped to annex 1 of the standard. New summary of Biggs and Tang (2011). Taxonomies checked against the original texts; the Harrow recommendation is narrowed to its perceptual and skilled-movement levels for art, design and architecture (its top level is about movement as art, i.e. dance and acting), with Simpson added for inventing new ways of making.
+
 ## 1.0.0 – 2026-12
 
 Esimene avalik versioon. Kava sai alguse kohandatud GPT-na (KavaGPT), mida kasutasid Eesti Kunstiakadeemia õppekavaarenduse inkubaatori KAVA osalejad. Võrreldes GPT-ga:
