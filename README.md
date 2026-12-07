@@ -16,7 +16,7 @@ Add-ons for AI assistants such as Claude and ChatGPT. Each one teaches your assi
 Each plugin's own page has step-by-step instructions. In short:
 
 - **Claude (app or website):** add the plugin from the Directory, or download it from [Releases](https://github.com/tanelkarp/plugins/releases) and upload it under **Customize → Skills**.
-- **ChatGPT:** download the plugin's `-plugin.zip` file from [Releases](https://github.com/tanelkarp/plugins/releases). A workspace owner or admin uploads it under **Admin console → Plugins → Add → Upload plugin**.
+- **ChatGPT:** download the plugin's zip file from [Releases](https://github.com/tanelkarp/plugins/releases). A workspace owner or admin uploads it under **Admin console → Plugins → Add → Upload plugin**.
 - **Developers:** this repository is also a plugin marketplace for Claude Code. Add it with `/plugin marketplace add tanelkarp/plugins`, then install a plugin with, for example, `/plugin install kava@tanel-karp`.
 
 You don't need a GitHub account to use any of the plugins.
@@ -40,7 +40,7 @@ Lisad tehisaru assistentidele, nagu Claude ja ChatGPT. Iga lisa õpetab assisten
 | [Humanizer ET](plugins/humanizer-et) | Kontrollib või toimetab eestikeelset teksti: tehisaru mustrid, tõlkekeel, kantseliit, kirjavahemärgid ja selge keel. | Claude |
 | [Kava](plugins/kava) | Osa kõrgkoolide haridusdisaini tööriistakastist. Aitab loovalade kõrgkoolide õppekavu, mooduleid ja ainekaarte hinnata ja ümber kujundada kõrgharidusstandardi ja hea tava järgi. | Claude, ChatGPT |
 
-**Paigaldamine.** Iga lisa lehel on täpsed juhised. Claude'is lisa see kataloogist (*Directory*) või laadi [Releases](https://github.com/tanelkarp/plugins/releases)-lehelt alla ja laadi üles menüüs **Customize → Skills**. ChatGPT-s lisab tööruumi omanik või administraator lisa `-plugin.zip`-faili menüüs **Admin console → Plugins → Add → Upload plugin**. GitHubi kontot ei ole vaja.
+**Paigaldamine.** Iga lisa lehel on täpsed juhised. Claude'is lisa see kataloogist (*Directory*) või laadi [Releases](https://github.com/tanelkarp/plugins/releases)-lehelt alla ja laadi üles menüüs **Customize → Skills**. ChatGPT-s lisab tööruumi omanik või administraator lisa zip-faili menüüs **Admin console → Plugins → Add → Upload plugin**. GitHubi kontot ei ole vaja.
 
 **Privaatsus.** Lisad ei kogu, salvesta ega saada sinu andmeid. Teksti töötleb ainult tehisaru assistent, mida juba kasutad.
 

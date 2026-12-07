@@ -1,6 +1,6 @@
 ---
 name: kava
-description: "Evaluate and redesign higher-education curricula, modules and course descriptions (õppekava, moodul, ainekaart) in art, design, architecture, music, theatre, film and other creative fields, against the Estonian higher education standard (kõrgharidusstandard) and good practice. Works in Estonian."
+description: "Hindab ja kujundab ümber loovalade kõrgkoolide õppekavu, mooduleid ja ainekaarte kõrgharidusstandardi ja hea tava järgi (kunst, disain, arhitektuur, muusika, teater, film). Evaluates and redesigns curricula, modules and course descriptions in creative higher education against the Estonian higher education standard. Works in Estonian."
 ---
 
 # Kava: curriculum design partner for creative higher education

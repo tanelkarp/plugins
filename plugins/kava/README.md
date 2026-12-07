@@ -39,7 +39,7 @@ Kava sai alguse kohandatud GPT-na, mida kasutasid Eesti Kunstiakadeemia õppekav
 
 **Claude'i rakendus (claude.ai, Cowork):** laadi [Releases](https://github.com/tanelkarp/plugins/releases)-lehelt alla `kava.zip`, ava **Customize → Skills**, vajuta **+** ja vali **Upload a skill**.
 
-**ChatGPT:** laadi [Releases](https://github.com/tanelkarp/plugins/releases)-lehelt alla `kava-plugin.zip`. Tööruumi omanik või administraator lisab selle tööruumile: **Admin console → Plugins → Add → Upload plugin**. Kui sul on ChatGPT-s lisade üleslaadimise õigus, saad faili ise üles laadida.
+**ChatGPT:** laadi [Releases](https://github.com/tanelkarp/plugins/releases)-lehelt alla sama `kava.zip`. Tööruumi omanik või administraator lisab selle tööruumile: **Admin console → Plugins → Add → Upload plugin**. Kui sul on ChatGPT-s lisade üleslaadimise õigus, saad faili ise üles laadida.
 
 **Claude Code:**
 
@@ -83,7 +83,7 @@ It started as a custom GPT used by the participants of the KAVA Curriculum Devel
 
 **Install:**
 - Claude app: download `kava.zip` from [Releases](https://github.com/tanelkarp/plugins/releases) and upload it under **Customize → Skills**.
-- ChatGPT: a workspace owner or admin uploads `kava-plugin.zip` under **Admin console → Plugins → Add → Upload plugin**.
+- ChatGPT: a workspace owner or admin uploads the same `kava.zip` under **Admin console → Plugins → Add → Upload plugin**.
 - Claude Code: `/plugin marketplace add tanelkarp/plugins`, then `/plugin install kava@tanel-karp`.
 
 **What it runs:** nothing. Kava is instructions and text files only and sends your documents nowhere; your AI service processes them. See the [privacy policy](PRIVACY.md) and [security policy](../../SECURITY.md).
